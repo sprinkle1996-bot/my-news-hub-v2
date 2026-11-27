@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News Desk</title>
+  <style>
+    :root {
+      --bg: #0f1115; --card: #181c23; --text: #e6e8ec;
+      --muted: #8b949e; --accent: #3b82f6; --border: #2a303c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg); color: var(--text);
+      max-width: 940px; margin: 0 auto; padding: 1.25rem 1rem 3rem;
+    }
+    header {
+      display: flex; justify-content: space-between; align-items: baseline;
+      flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;
+    }
+    h1 { font-size: 1.5rem; letter-spacing: -0.02em; }
+    #updated { font-size: 0.82rem; color: var(--muted); }
+
+    /* Top Category Tabs */
+    .tabs {
+      display: flex; gap: 0.35rem; overflow-x: auto;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.6rem; margin-bottom: 1rem;
+      -webkit-overflow-scrolling: touch;
+    }
+    .tab-btn {
+      background: transparent; color: var(--muted); border: none;
+      padding: 0.45rem 0.85rem; border-radius: 8px; cursor: pointer;
+      font-size: 0.88rem; font-weight: 600; white-space: nowrap;
+      display: flex; align-items: center; gap: 0.4rem;
+    }
+    .tab-btn:hover { color: var(--text); background: #1d222b; }
+    .tab-btn.active { background: var(--accent); color: #fff; }
+    .tab-count {
+      font-size: 0.72rem; opacity: 0.8; background: rgba(0, 0, 0, 0.25);
+      padding: 0.1rem 0.4rem; border-radius: 999px;
+    }
+
+    /* Search + Source Filter */
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.25rem;
+    }
+    .search-input, .source-select {
+      background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 0.55rem 0.85rem; font-size: 0.9rem; outline: none;
+    }
+    .search-input { flex: 1; min-width: 200px; }
+    .search-input:focus, .source-select:focus { border-color: var(--accent); }
+
+    /* Article Cards */
+    .feed { display: flex; flex-direction: column; gap: 0.75rem; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1rem; display: flex; flex-direction: column; gap: 0.5rem;
+    }
+    .meta {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 0.5rem; font-size: 0.75rem; color: var(--muted);
+    }
+    .meta-left { display: flex; align-items: center; gap: 0.5rem; }
+    .source-badge { color: var(--text); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+
+    .pill {
+      padding: 0.15rem 0.5rem; border-radius: 4px; font-weight: 700;
+      font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .pill-News     { background: #1e293b; color: #cbd5e1; }
+    .pill-Politics { background: #3b1d2e; color: #f472b6; }
+    .pill-Tech     { background: #1e2245; color: #818cf8; }
+    .pill-Finance  { background: #143326; color: #34d399; }
+    .pill-Sports   { background: #3b2614; color: #fb923c; }
+    .pill-World    { background: #152e3d; color: #38bdf8; }
+
+    .title {
+      font-size: 1.05rem; line-height: 1.4; color: var(--text);
+      text-decoration: none; font-weight: 500;
+    }
+    .title:hover { text-decoration: underline; }
+    .actions { display: flex; gap: 0.9rem; margin-top: 0.15rem; font-size: 0.78rem; }
+    .sub-link { color: #93c5fd; text-decoration: none; }
+    .sub-link:hover { text-decoration: underline; }
+    .empty { color: var(--muted); text-align: center; padding: 2.5rem 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>News Desk</h1>
+    <span id="updated">Loading...</span>
+  </header>
+
+  <nav class="tabs" id="tabs"></nav>
+
+  <div class="controls">
+    <input type="search" id="search" class="search-input" placeholder="Search headlines, outlets, or topics..." />
+    <select id="sourceSelect" class="source-select">
+      <option value="All">All Sources</option>
+    </select>
+  </div>
+
+  <main class="feed" id="feed"></main>
+
+  <script>
+    const TABS = ["All", "News", "Politics", "Tech", "Finance", "Sports", "World"];
+    let allArticles = [];
+    let activeTab = "All";
+    let activeSource = "All";
+    let searchQuery = "";
+
+    function getDataUrl() {
+      const host = window.location.hostname;
+      if (host.endsWith(".github.io")) {
+        const user = host.replace(".github.io", "");
+        const repo = window.location.pathname.split("/").filter(Boolean)[0];
+        if (user && repo) {
+          return `https://raw.githubusercontent.com/${user}/${repo}/main/data/news.json?t=${Date.now()}`;
+        }
+      }
+      return `./data/news.json?t=${Date.now()}`;
+    }
+
+    function renderTabs() {
+      const container = document.getElementById("tabs");
+      container.innerHTML = "";
+      TABS.forEach(tab => {
+        const count = tab === "All"
+          ? allArticles.length
+          : allArticles.filter(a => a.tag === tab).length;
+
+        const btn = document.createElement("button");
+        btn.className = `tab-btn ${tab === activeTab ? "active" : ""}`;
+        btn.innerHTML = `${tab} <span class="tab-count">${count}</span>`;
+        btn.onclick = () => {
+          activeTab = tab;
+          activeSource = "All";
+          populateSources();
+          renderTabs();
+          renderFeed();
+        };
+        container.appendChild(btn);
+      });
+    }
+
+    function populateSources() {
+      const select = document.getElementById("sourceSelect");
+      select.innerHTML = '<option value="All">All Sources</option>';
+      const subset = activeTab === "All"
+        ? allArticles
+        : allArticles.filter(a => a.tag === activeTab);
+      const sources = [...new Set(subset.map(a => a.source))].sort();
+      sources.forEach(src => {
+        const opt = document.createElement("option");
+        opt.value = src;
+        opt.textContent = src;
+        select.appendChild(opt);
+      });
+      select.value = activeSource;
+    }
+
+    function renderFeed() {
+      const feed = document.getElementById("feed");
+      feed.innerHTML = "";
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = allArticles.filter(item => {
+        const matchTab = activeTab === "All" || item.tag === activeTab;
+        const matchSource = activeSource === "All" || item.source === activeSource;
+        const matchSearch = !q ||
+          item.title.toLowerCase().includes(q) ||
+          item.source.toLowerCase().includes(q) ||
+          item.tag.toLowerCase().includes(q);
+        return matchTab && matchSource && matchSearch;
+      });
+
+      if (!filtered.length) {
+        feed.innerHTML = '<div class="empty">No matching stories found.</div>';
+        return;
+      }
+
+      filtered.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+
+        const left = document.createElement("div");
+        left.className = "meta-left";
+
+        const pill = document.createElement("span");
+        pill.className = `pill pill-${item.tag}`;
+        pill.textContent = item.tag;
+
+        const src = document.createElement("span");
+        src.className = "source-badge";
+        src.textContent = item.source;
+
+        left.append(pill, src);
+
+        const time = document.createElement("span");
+        time.textContent = item.timestamp
+          ? new Date(item.timestamp * 1000).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })
+          : "";
+
+        meta.append(left, time);
+
+        const title = document.createElement("a");
+        title.className = "title";
+        title.href = item.archive_url || item.link;
+        title.target = "_blank";
+        title.rel = "noopener noreferrer";
+        title.textContent = item.title;
+
+        const actions = document.createElement("div");
+        actions.className = "actions";
+        const orig = document.createElement("a");
+        orig.className = "sub-link";
+        orig.href = item.link;
+        orig.target = "_blank";
+        orig.rel = "noopener noreferrer";
+        orig.textContent = item.archive_available
+          ? "Original Site ↗"
+          : "Original Site (No Archive Snapshot Yet) ↗";
+        actions.appendChild(orig);
+
+        card.append(meta, title, actions);
+        feed.appendChild(card);
+      });
+    }
+
+    document.getElementById("search").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderFeed();
+    });
+
+    document.getElementById("sourceSelect").addEventListener("change", e => {
+      activeSource = e.target.value;
+      renderFeed();
+    });
+
+    async function init() {
+      renderTabs();
+      try {
+        const res = await fetch(getDataUrl());
+        if (!res.ok) throw new Error("Not found");
+        const data = await res.json();
+        allArticles = data.articles || [];
+        document.getElementById("updated").textContent =
+          `${allArticles.length} stories • Updated ${new Date(data.updated_at).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`;
+        renderTabs();
+        populateSources();
+        renderFeed();
+      } catch (err) {
+        document.getElementById("updated").textContent = "Waiting for first GitHub Action run...";
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
