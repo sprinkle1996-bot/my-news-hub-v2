@@ -1,59 +1,365 @@
 {
-  "updated_at": "2026-11-27T23:41:01.933850+00:00",
+  "updated_at": "2026-11-28T06:09:03.557434+00:00",
   "articles": [
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Pharmacies get new powers to swap prescriptions during shortages",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1795845611,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Walmart Promo Codes: 20% Off for November 2026",
+      "link": "https://www.wired.com/story/top-walmart-promo-codes/",
+      "timestamp": 1795845600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261118063407/https://www.wired.com/story/top-walmart-promo-codes/"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Govee Discount Codes and Deals: 30% Off",
+      "link": "https://www.wired.com/story/govee-discount-code/",
+      "timestamp": 1795845600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261109164440/https://www.wired.com/story/govee-discount-code/"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Motley Fool Promo Code: $200 Off on Stock Advisor November 2026",
+      "link": "https://www.wired.com/story/the-motley-fool-promo-code/",
+      "timestamp": 1795845600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261107142357/https://www.wired.com/story/the-motley-fool-promo-code/"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Corsair Discount Code: Up to 50% Off for November 2026",
+      "link": "https://www.wired.com/story/corsair-coupon/",
+      "timestamp": 1795845600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261116160252/https://www.wired.com/story/corsair-coupon/"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Zoro Coupon Codes: 20% Off November 2026",
+      "link": "https://www.wired.com/story/zoro-promo-code/",
+      "timestamp": 1795845600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261109225824/https://www.wired.com/story/zoro-promo-code/"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Udemy Coupon Codes: 20% Off November 2026",
+      "link": "https://www.wired.com/story/udemy-promo-code/",
+      "timestamp": 1795845600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261113115054/https://www.wired.com/story/udemy-promo-code/"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Ray-Ban Promo Codes: Save 50% in November 2026",
+      "link": "https://www.wired.com/story/ray-ban-promo-code/",
+      "timestamp": 1795845600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261106183907/https://www.wired.com/story/ray-ban-promo-code/"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
+      "link": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
+      "timestamp": 1795843176,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Aston Villa 2027 Transfer DealSheet - The New York Times - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7806179/2026/11/27/aston-villa-dealsheet-transfer-plans-2027/?unlocked_article_code=1.TlE.5E3C.7clbefyXcXWm&source=emp_shared_article&smid=url-share-ta",
+      "timestamp": 1795839737,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7806179/2026/11/27/aston-villa-dealsheet-transfer-plans-2027/?unlocked_article_code=1.TlE.5E3C.7clbefyXcXWm&source=emp_shared_article&smid=url-share-ta"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Texas AG-elect won't defend Ten Commandments classroom law",
+      "link": "https://thehill.com/homenews/state-watch/6245846-texas-ag-johnson-ten-commandments/",
+      "timestamp": 1795837488,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6245846-texas-ag-johnson-ten-commandments/"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "timestamp": 1795836600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128040935/https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "The absolute best Black Friday deals you can still get",
+      "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
+      "timestamp": 1795836512,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128040911/https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "China Import Logistics Fell 0.6% in January-October, Xinhua Says - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-28/china-import-logistics-fell-0-6-in-january-october-xinhua-says",
+      "timestamp": 1795834860,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-28/china-import-logistics-fell-0-6-in-january-october-xinhua-says"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Politics",
+      "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
+      "link": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews",
+      "timestamp": 1795834800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe",
+      "link": "https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b?mod=rss_worldnews",
+      "timestamp": 1795834800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b?mod=rss_worldnews"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
+      "link": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews",
+      "timestamp": 1795834800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
+      "link": "https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html",
+      "timestamp": 1795833993,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html"
+    },
     {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction",
       "link": "https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html",
-      "timestamp": 1795822631,
+      "timestamp": 1795833232,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html"
     },
     {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7817627/2026/11/27/guardians-rockies-spending-spending-salary-floor/?unlocked_article_code=1.T1E.tPyE.gquoEVQNOYlk&source=emp_shared_article&smid=url-share-ta",
+      "timestamp": 1795832779,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7817627/2026/11/27/guardians-rockies-spending-spending-salary-floor/?unlocked_article_code=1.T1E.tPyE.gquoEVQNOYlk&source=emp_shared_article&smid=url-share-ta"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Set time aside for children to read for pleasure, schools to be told",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1795832449,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Finance",
+      "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
+      "link": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main",
+      "timestamp": 1795831200,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Finance",
+      "title": "Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks",
+      "link": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main",
+      "timestamp": 1795830240,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main"
+    },
+    {
       "source": "The Verge",
       "tag": "Tech",
-      "title": "Roborock, Dreame, and Eufy are cutting robovac prices in half for Black Friday",
+      "title": "We found 60-odd Black Friday deals we love for $100 or less",
+      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "timestamp": 1795829400,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128014005/https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Dean says 'Pennsylvania deserves better' as she mulls challenging Fetterman",
+      "link": "https://thehill.com/homenews/house/6245814-madeleine-dean-senate-bid-fetterman/",
+      "timestamp": 1795829223,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/house/6245814-madeleine-dean-senate-bid-fetterman/"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung",
+      "link": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
+      "timestamp": 1795829163,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128020928/https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "China's premium puffer jacket push meets consumer resistance",
+      "link": "https://www.reuters.com/business/retail-consumer/chinas-premium-puffer-jacket-push-meets-consumer-resistance-2026-11-28/",
+      "timestamp": 1795827900,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/retail-consumer/chinas-premium-puffer-jacket-push-meets-consumer-resistance-2026-11-28/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Tech",
+      "title": "Copper thieves prey on Japan’s ancient shrines in AI frenzy",
+      "link": "https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1",
+      "timestamp": 1795827764,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Mamdani recovering after 'successful' Achilles surgery",
+      "link": "https://thehill.com/homenews/state-watch/6245795-nyc-mayor-achilles-surgery-success/",
+      "timestamp": 1795826001,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6245795-nyc-mayor-achilles-surgery-success/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Taiwan Goes to Polls in Tight Local Elections as China Watches - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches",
+      "timestamp": 1795825200,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "US Black Friday online sales to cross $13 billion, Adobe says",
+      "link": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/",
+      "timestamp": 1795824360,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
+      "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
+      "timestamp": 1795824169,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128000955/https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+      "link": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+      "timestamp": 1795824060,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Finance",
+      "title": "JPMorgan Plans a Private Club for Well-Heeled Clients in a 1930s Branch",
+      "link": "https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=rss_markets_main",
+      "timestamp": 1795824000,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=rss_markets_main"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
+      "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
+      "timestamp": 1795823599,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128000958/https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Five Big Questions for the 2028 Presidential Race",
+      "link": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
+      "timestamp": 1795823512,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer, CEO Says - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-27/trans-mountain-to-ship-fully-loaded-tankers-by-summer-ceo-says",
+      "timestamp": 1795823479,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/trans-mountain-to-ship-fully-loaded-tankers-by-summer-ceo-says"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "15 hospitalized in potential Thanksgiving food poisoning at Florida medical center",
+      "link": "https://thehill.com/homenews/state-watch/6245776-leon-medical-center-food-poisoning/",
+      "timestamp": 1795823223,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6245776-leon-medical-center-food-poisoning/"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
       "link": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
       "timestamp": 1795822337,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128001003/https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026"
     },
     {
       "source": "The Verge",
       "tag": "Tech",
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "link": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "timestamp": 1795822232,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-      "timestamp": 1795822200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "Save Up to $100 on Shark Depuffi and FacialPro Glow (2026)",
-      "link": "https://www.wired.com/story/shark-depuffi-black-friday-deals-11-27-2026/",
-      "timestamp": 1795822024,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/shark-depuffi-black-friday-deals-11-27-2026/"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "The Best Black Friday Gaming Deals I’ve Found (2026)",
-      "link": "https://www.wired.com/story/black-friday-gaming-deals-11-27-2026/",
-      "timestamp": 1795821334,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/black-friday-gaming-deals-11-27-2026/"
+      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
+      "link": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
+      "timestamp": 1795822320,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261128030115/https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale"
     },
     {
       "source": "The Hill",
@@ -76,7 +382,7 @@
     {
       "source": "The Hill",
       "tag": "Politics",
-      "title": "Employees at GTA 6 develop Rockstar Games reject union",
+      "title": "Employees at GTA 6 developer Rockstar Games reject union",
       "link": "https://thehill.com/blogs/in-the-know/6245743-rockstar-employees-reject-union/",
       "timestamp": 1795820201,
       "archive_available": false,
@@ -92,22 +398,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Aston Villa 2027 Transfer DealSheet - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7806179/2026/11/27/aston-villa-dealsheet-transfer-plans-2027/?unlocked_article_code=1.TlE.5E3C.7clbefyXcXWm&source=emp_shared_article&smid=url-share-ta",
-      "timestamp": 1795819984,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7806179/2026/11/27/aston-villa-dealsheet-transfer-plans-2027/?unlocked_article_code=1.TlE.5E3C.7clbefyXcXWm&source=emp_shared_article&smid=url-share-ta"
-    },
-    {
-      "source": "The Verge",
+      "source": "Bloomberg",
       "tag": "Tech",
-      "title": "The absolute best Black Friday deals we’ve found (so far)",
-      "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "timestamp": 1795819437,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127220949/https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas"
+      "title": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
+      "timestamp": 1795819464,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices"
     },
     {
       "source": "The Hill",
@@ -119,13 +416,13 @@
       "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/international/6245694-russian-sabotage-ukraine-war-zelensky-trump-putin-friend/"
     },
     {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "The new iPad Mini is getting its first major discount for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-      "timestamp": 1795818600,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127230647/https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026"
+      "source": "Bloomberg",
+      "tag": "Sports",
+      "title": "Jailed Brazil Beach Soccer Star Drawn Into Russia-US Spy Dispute - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-27/jailed-brazil-beach-soccer-star-drawn-into-russia-us-spy-dispute",
+      "timestamp": 1795818596,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/jailed-brazil-beach-soccer-star-drawn-into-russia-us-spy-dispute"
     },
     {
       "source": "NPR Politics",
@@ -146,15 +443,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7814000/2026/11/27/arsenal-transfer-dealsheet-2027-plans/?unlocked_article_code=1.TlE.KLgm.TlmXyTFXTAhj&source=emp_shared_article&smid=ta-ios-share"
     },
     {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "Best Black Friday Deals on My Favorite Shark Vacuums: Up to $600 Off (2026)",
-      "link": "https://www.wired.com/story/shark-vacuum-black-friday-deals-11-27-2026/",
-      "timestamp": 1795817466,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/shark-vacuum-black-friday-deals-11-27-2026/"
-    },
-    {
       "source": "WSJ",
       "tag": "World",
       "title": "S&P Revises Outlook on France’s Credit Rating to Negative From Stable",
@@ -164,15 +452,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/europe/s-p-revises-outlook-on-french-credit-rating-to-negative-from-stable-eab7384f?mod=rss_worldnews"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7814726/2026/11/27/lsu-sec-membership-independence/?unlocked_article_code=1.TlE.iVsU.12RG4MMtOr6o&source=emp_shared_article&smid=url-share-ta",
-      "timestamp": 1795817224,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7814726/2026/11/27/lsu-sec-membership-independence/?unlocked_article_code=1.TlE.iVsU.12RG4MMtOr6o&source=emp_shared_article&smid=url-share-ta"
-    },
-    {
       "source": "BBC",
       "tag": "World",
       "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
@@ -180,15 +459,6 @@
       "timestamp": 1795817002,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "'SNL' caregiving sketch gives new momentum to bipartisan push in Congress",
-      "link": "https://thehill.com/homenews/6243704-snl-skit-boosts-caregiver-legislation/",
-      "timestamp": 1795816800,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/6243704-snl-skit-boosts-caregiver-legislation/"
     },
     {
       "source": "NPR Politics",
@@ -206,43 +476,25 @@
       "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
       "timestamp": 1795816553,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127224137/https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261128060046/https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Allstate has been suffering an outage since Monday",
-      "link": "https://www.theverge.com/tech/1044612/allstate-has-been-suffering-an-outage-since-monday",
-      "timestamp": 1795816362,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127221003/https://www.theverge.com/tech/1044612/allstate-has-been-suffering-an-outage-since-monday"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "The 25 best gaming deals we’ve found so far for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-      "timestamp": 1795816200,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127220946/https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale"
-    },
-    {
-      "source": "The Hill",
+      "source": "Bloomberg",
       "tag": "Politics",
-      "title": "Prince William responds after the Diana Award says it can't meet financial obligations",
-      "link": "https://thehill.com/blogs/in-the-know/6245656-prince-william-diana-award-administration/",
-      "timestamp": 1795815141,
+      "title": "France Outlook Cut to Negative by S&P in Pre-Election Warning - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-27/france-outlook-cut-to-negative-by-s-p-in-pre-election-warning",
+      "timestamp": 1795816505,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/blogs/in-the-know/6245656-prince-william-diana-award-administration/"
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/france-outlook-cut-to-negative-by-s-p-in-pre-election-warning"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Weather delay will cost $700,000 for Hawaii All-Star band performing at Macy's Thanksgiving Day parade",
-      "link": "https://thehill.com/homenews/state-watch/6245658-macys-thanksgiving-day-parade-weather-delay-hawaii-band/",
-      "timestamp": 1795814201,
+      "source": "BBC",
+      "tag": "World",
+      "title": "Charity founded in Captain Tom's name bids to be struck off",
+      "link": "https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1795814790,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6245658-macys-thanksgiving-day-parade-weather-delay-hawaii-band/"
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "WSJ",
@@ -252,24 +504,6 @@
       "timestamp": 1795814160,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Ontario's Doug Ford calls for US-style self-defense laws after violent home invasions",
-      "link": "https://thehill.com/policy/international/6245638-ontario-doug-ford-self-defense-toronto-home-invasions/",
-      "timestamp": 1795813926,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/international/6245638-ontario-doug-ford-self-defense-toronto-home-invasions/"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "Best Amazon Device Black Friday Deals I’ve Found (2026): Kindles, Echo Speakers",
-      "link": "https://www.wired.com/story/best-amazon-device-black-friday-deals-11-27-2026/",
-      "timestamp": 1795812690,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/best-amazon-device-black-friday-deals-11-27-2026/"
     },
     {
       "source": "BBC",
@@ -290,15 +524,6 @@
       "archive_url": "http://web.archive.org/web/20261127110716/https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=rss_worldnews"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Politics",
-      "title": "New York Senate Majority Leader Andrea Stewart-Cousins Dies - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX24wOVFmbDZDU2VONmY0cWR1UU4wRk5DS3FmY3lONExFZEk2VkI0dTMwdHZnVzBHMkxuRTItc2tqNzBKTk1nUm5oTE52dV9yOHVUazVaZHl6VmJfc2g3SHN0aE9qbnVfQlBCYmdjYVoyQzlfNEF3ZU12TnY0REdmeHJPNm5TOGZjWnRwemlUakNkMnhMWlI4NXJURFdIVGxZUkYtV1gwcVZvakkxcEY4?oc=5",
-      "timestamp": 1795810294,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
       "source": "Reuters",
       "tag": "World",
       "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
@@ -306,15 +531,6 @@
       "timestamp": 1795810017,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade-2026-11-27/"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "Best Black Friday AirPods Deals I’ve Found (2026)",
-      "link": "https://www.wired.com/story/best-black-friday-airpods-deals-11-27-2026/",
-      "timestamp": 1795809103,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/best-black-friday-airpods-deals-11-27-2026/"
     },
     {
       "source": "WSJ",
@@ -335,60 +551,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/meloni-seethes-at-zelenskyy-for-not-warning-her-on-libya-strike"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Flyers’ Matvei Michkov scratched vs. Canucks due to internal team matter - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7817096/2026/11/27/flyers-matvei-michkov-scratched-team-violation/",
-      "timestamp": 1795809038,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7817096/2026/11/27/flyers-matvei-michkov-scratched-team-violation/"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’",
-      "link": "https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d",
-      "timestamp": 1795807980,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "Black Friday Deals on Household Essentials and Affordable Toys to Donate",
-      "link": "https://www.wired.com/story/black-friday-deals-essentials-11-27-2026/",
-      "timestamp": 1795807593,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/black-friday-deals-essentials-11-27-2026/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-      "timestamp": 1795807131,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Everton 2027 Transfer DealSheet - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7808977/2026/11/27/everton-dealsheet-transfer-plans-2027/?unlocked_article_code=1.TlE.Gv-l.Bxy8h8G-V9yE&source=emp_shared_article&smid=ta-ios-share",
-      "timestamp": 1795806485,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7808977/2026/11/27/everton-dealsheet-transfer-plans-2027/?unlocked_article_code=1.TlE.Gv-l.Bxy8h8G-V9yE&source=emp_shared_article&smid=ta-ios-share"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "Black Friday Mattress Deals: Get Up to 55% Off (2026)",
-      "link": "https://www.wired.com/story/black-friday-mattress-deals-11-27-2026/",
-      "timestamp": 1795806448,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/black-friday-mattress-deals-11-27-2026/"
-    },
-    {
       "source": "WSJ",
       "tag": "World",
       "title": "U.S. Strikes Vessel Attempting Blockade Run Near Iran",
@@ -396,42 +558,6 @@
       "timestamp": 1795806420,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/u-s-strikes-vessel-attempting-blockade-run-near-iran-338439e4?mod=rss_worldnews"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1795806198,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Trump’s AI Gambit Fuels Wild Thanksgiving Week on Wall Street - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-27/trump-s-ai-gambit-fuels-wild-thanksgiving-week-on-wall-street",
-      "timestamp": 1795805016,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/trump-s-ai-gambit-fuels-wild-thanksgiving-week-on-wall-street"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1795804970,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127180117/https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Anthropic Shares Jump After Volatile First Week Since IPO - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
-      "timestamp": 1795804115,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo"
     },
     {
       "source": "Reuters",
@@ -443,22 +569,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/media-telecom/verizon-talks-over-6-billion-deal-fidium-ft-reports-2026-11-27/"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-27/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says",
-      "timestamp": 1795803177,
+      "source": "Financial Times",
+      "tag": "Tech",
+      "title": "Can AI crack encryption?",
+      "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+      "timestamp": 1795803411,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-11-27/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "Israeli Report on Soldiers Using Palestinians as Human Shields Ignites National Backlash",
-      "link": "https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca?mod=rss_worldnews",
-      "timestamp": 1795802400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca?mod=rss_worldnews"
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1"
     },
     {
       "source": "BBC",
@@ -479,24 +596,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398?syn-25a6b1a6=1"
     },
     {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Watch: What has happened to DWP online services?",
-      "link": "https://www.bbc.co.uk/news/videos/cqm251rv0vyyo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1795799831,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/cqm251rv0vyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
-      "link": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_worldnews",
-      "timestamp": 1795799520,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_worldnews"
-    },
-    {
       "source": "Ars Technica",
       "tag": "Tech",
       "title": "The best Black Friday deals Ars could find",
@@ -506,31 +605,22 @@
       "archive_url": "http://web.archive.org/web/20261127181407/https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
     },
     {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Mexico files complaint with US over DEA tip line on alleged traffickers, official corruption",
-      "link": "https://www.reuters.com/world/americas/mexico-files-complaint-with-us-over-dea-tip-line-alleged-drug-traffickers-2026-11-27/",
-      "timestamp": 1795798089,
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Aaron Rodgers clears waivers following Steelers release, becomes free agent - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7814651/2026/11/26/aaron-rodgers-clears-waivers-free-agent-nfl-steelers/",
+      "timestamp": 1795798920,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/americas/mexico-files-complaint-with-us-over-dea-tip-line-alleged-drug-traffickers-2026-11-27/"
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7814651/2026/11/26/aaron-rodgers-clears-waivers-free-agent-nfl-steelers/"
     },
     {
-      "source": "Reuters",
+      "source": "AP",
       "tag": "News",
-      "title": "At least eight found dead on migrant boat off Spain's Canary Islands",
-      "link": "https://www.reuters.com/world/least-eight-found-dead-migrant-boat-off-spains-canary-islands-2026-11-27/",
-      "timestamp": 1795797826,
+      "title": "Pizza Hut cofounder Dan Carney dies, nearly seven decades after first launching the business",
+      "link": "https://apnews.com/article/pizza-hut-wichita-dan-carney-d9598b11d78baaca37583cafca43bda2",
+      "timestamp": 1795798020,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/least-eight-found-dead-migrant-boat-off-spains-canary-islands-2026-11-27/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Tech",
-      "title": "Explainer: A million satellites? What SpaceX's Starmind could mean for Earth and space",
-      "link": "https://www.reuters.com/business/environment/million-satellites-what-spacexs-starmind-could-mean-earth-space-2026-11-27/",
-      "timestamp": 1795794611,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/environment/million-satellites-what-spacexs-starmind-could-mean-earth-space-2026-11-27/"
+      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/pizza-hut-wichita-dan-carney-d9598b11d78baaca37583cafca43bda2"
     },
     {
       "source": "NYT Politics",
@@ -560,31 +650,13 @@
       "archive_url": "http://web.archive.org/web/20261127193512/https://apnews.com/article/associated-press-berlin-geir-moulson-dies-db285b6c2e6e84a19dbb4bd38252bb69"
     },
     {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Five Big Questions for the 2028 Presidential Race",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
-      "timestamp": 1795789985,
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Joe Milton, Eagles stun Cowboys with biggest comeback on Thanksgiving in NFL history - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7814876/2026/11/26/eagles-vs-cowboys-result-thanksgiving-game-takeaways/",
+      "timestamp": 1795785240,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Where El Niño Could Deliver the Best Snow This Winter - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/features/2026-11-27/snow-report-ski-resorts-with-best-conditions-forecast",
-      "timestamp": 1795788008,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/features/2026-11-27/snow-report-ski-resorts-with-best-conditions-forecast"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Finance",
-      "title": "France Slips Into Recession as Exports Sag",
-      "link": "https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5?mod=rss_worldnews",
-      "timestamp": 1795786740,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127154002/https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5?mod=rss_worldnews"
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7814876/2026/11/26/eagles-vs-cowboys-result-thanksgiving-game-takeaways/"
     },
     {
       "source": "MIT Tech Review",
@@ -603,15 +675,6 @@
       "timestamp": 1795783680,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?mod=rss_markets_main"
-    },
-    {
-      "source": "AP",
-      "tag": "Finance",
-      "title": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year",
-      "link": "https://apnews.com/article/stock-markets-tariffs-ai-profits-energy-c7ef10c1dbc5fa09668bd4fe0729c613",
-      "timestamp": 1795783605,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127194836/https://apnews.com/article/stock-markets-tariffs-ai-profits-energy-c7ef10c1dbc5fa09668bd4fe0729c613"
     },
     {
       "source": "Financial Times",
@@ -674,7 +737,7 @@
       "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
       "timestamp": 1795780190,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127141505/https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france"
+      "archive_url": "http://web.archive.org/web/20261128032610/https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france"
     },
     {
       "source": "Ars Technica",
@@ -684,6 +747,15 @@
       "timestamp": 1795779004,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261127132646/https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/"
+    },
+    {
+      "source": "AP",
+      "tag": "Sports",
+      "title": "NFL’s Thanksgiving tripleheader has impressive comebacks and fantastic finishes",
+      "link": "https://apnews.com/article/bears-lions-eagles-cowboys-bills-chiefs-48f0e1b13dab12e8ca898f305701732d",
+      "timestamp": 1795777200,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/bears-lions-eagles-cowboys-bills-chiefs-48f0e1b13dab12e8ca898f305701732d"
     },
     {
       "source": "NPR",
@@ -746,7 +818,7 @@
       "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
       "timestamp": 1795773600,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127121026/https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court"
+      "archive_url": "http://web.archive.org/web/20261128053055/https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court"
     },
     {
       "source": "NPR",
@@ -764,7 +836,7 @@
       "link": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
       "timestamp": 1795773600,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261127120830/https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn"
+      "archive_url": "http://web.archive.org/web/20261127234639/https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn"
     },
     {
       "source": "MIT Tech Review",
@@ -774,6 +846,15 @@
       "timestamp": 1795773600,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261127121620/https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Chinese households shed billions in consumer debt",
+      "link": "https://www.ft.com/content/8c5e0298-58f0-47e9-a843-513178d9fa2e?syn-25a6b1a6=1",
+      "timestamp": 1795771778,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/8c5e0298-58f0-47e9-a843-513178d9fa2e?syn-25a6b1a6=1"
     },
     {
       "source": "AP",
@@ -801,51 +882,6 @@
       "timestamp": 1795759740,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261126153350/https://apnews.com/article/europe-ukraine-budget-summit-loan-debt-f073925a2ed77232e0d7db404600985e"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Tech",
-      "title": "Asian Markets Rise as AI Sentiment Stabilizes",
-      "link": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d?mod=rss_markets_main",
-      "timestamp": 1795758780,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d?mod=rss_markets_main"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "The US and Europe have opposite economic problems",
-      "link": "https://www.ft.com/content/047e1a9d-0448-4ccd-aaec-c5c06125d111?syn-25a6b1a6=1",
-      "timestamp": 1795755825,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/047e1a9d-0448-4ccd-aaec-c5c06125d111?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "St James’s Place faces second financial adviser lawsuit",
-      "link": "https://www.ft.com/content/3085df6c-3ebc-418b-8503-70214935b2c0?syn-25a6b1a6=1",
-      "timestamp": 1795755622,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/3085df6c-3ebc-418b-8503-70214935b2c0?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Chinese households shed billions in consumer debt",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb3ZoOC1yWXJGSDI5bFIwd1VDQW1KRFRHaFJ4OTFXWmE3YWoyb3ptaVdfZkt6Qk1WRElFNXZYQ3NYbFlTejEtNGtEdHYtT0JVbFRGbl9QRnFtc0habW03dlZfeGc2M0tFUGRKNGdwVGdUb0I1djBGVkYtcWFzbDZRdG9OQno?oc=5",
-      "timestamp": 1795755604,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Joe Milton, Eagles stun Cowboys with biggest comeback on Thanksgiving in NFL history - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7814876/2026/11/26/eagles-vs-cowboys-result-thanksgiving-game-takeaways/",
-      "timestamp": 1795750106,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7814876/2026/11/26/eagles-vs-cowboys-result-thanksgiving-game-takeaways/"
     },
     {
       "source": "NPR Politics",
@@ -884,31 +920,13 @@
       "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
     },
     {
-      "source": "WSJ",
-      "tag": "Finance",
-      "title": "Pensions Trusted by Millions of Industrial Workers Make a Surprising Comeback",
-      "link": "https://www.wsj.com/finance/investing/pensions-trusted-by-millions-of-industrial-workers-make-a-surprising-comeback-9937ea46?mod=rss_markets_main",
-      "timestamp": 1795722900,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/investing/pensions-trusted-by-millions-of-industrial-workers-make-a-surprising-comeback-9937ea46?mod=rss_markets_main"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Strobe Talbott, Journalist Who Joined Clinton’s State Department, Has Died",
-      "link": "https://www.nytimes.com/2026/11/26/us/politics/strobe-talbott-dead.html",
-      "timestamp": 1795722827,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/11/26/us/politics/strobe-talbott-dead.html"
-    },
-    {
       "source": "TechCrunch",
       "tag": "Tech",
       "title": "X finally gets parental controls after 20 years",
       "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
       "timestamp": 1795721510,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261126205809/https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+      "archive_url": "http://web.archive.org/web/20261128040320/https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/?"
     },
     {
       "source": "Ars Technica",
@@ -926,7 +944,7 @@
       "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
       "timestamp": 1795712400,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261126195433/https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+      "archive_url": "http://web.archive.org/web/20261128042428/https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/?"
     },
     {
       "source": "Axios",
@@ -943,8 +961,8 @@
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
       "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "timestamp": 1795708800,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261126191332/https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
     },
     {
       "source": "Axios",
@@ -954,15 +972,6 @@
       "timestamp": 1795708455,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261126185645/https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Trump Administration’s Cuts to SNAP Threaten Free School Meals",
-      "link": "https://www.nytimes.com/2026/11/26/us/politics/snap-food-stamps-school-meals.html",
-      "timestamp": 1795707893,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/11/26/us/politics/snap-food-stamps-school-meals.html"
     },
     {
       "source": "MIT Tech Review",
@@ -990,15 +999,6 @@
       "timestamp": 1795695342,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261126140912/https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "How a Thanksgiving Tradition Connects to Presidential Powers",
-      "link": "https://www.nytimes.com/video/us/politics/100000011304420/trump-president-turkey-pardon-thanksgiving.html",
-      "timestamp": 1795694902,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/video/us/politics/100000011304420/trump-president-turkey-pardon-thanksgiving.html"
     },
     {
       "source": "Ars Technica",
@@ -1070,7 +1070,7 @@
       "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
       "timestamp": 1795640204,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261126190358/https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
+      "archive_url": "http://web.archive.org/web/20261128031336/https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
     },
     {
       "source": "MIT Tech Review",
@@ -1089,15 +1089,6 @@
       "timestamp": 1795612200,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261125133914/https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Tech",
-      "title": "Where to Find Bargains After the AI Power Boom Reality Check",
-      "link": "https://www.wsj.com/finance/where-to-find-bargains-after-the-ai-power-boom-reality-check-a6be0739?mod=rss_markets_main",
-      "timestamp": 1795602600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/where-to-find-bargains-after-the-ai-power-boom-reality-check-a6be0739?mod=rss_markets_main"
     }
   ]
 }
