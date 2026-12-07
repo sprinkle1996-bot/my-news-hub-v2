@@ -1,6 +1,348 @@
 {
-  "updated_at": "2026-12-06T23:53:28.265773+00:00",
+  "updated_at": "2026-12-07T06:00:45.495089+00:00",
   "articles": [
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "China showcases stealth fighters, drones at biggest air show as US officers look on",
+      "link": "https://www.reuters.com/world/china/chinas-air-force-enters-new-era-with-more-abundant-complete-systems-commander-2026-12-07/",
+      "timestamp": 1796622016,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/china/chinas-air-force-enters-new-era-with-more-abundant-complete-systems-commander-2026-12-07/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
+      "link": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
+      "timestamp": 1796620637,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Cyberattack shuts LG Energy Solution plants worldwide, other LG firms report intrusions",
+      "link": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/",
+      "timestamp": 1796620273,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "World",
+      "title": "Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal",
+      "link": "https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1",
+      "timestamp": 1796619878,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207051547/https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
+      "timestamp": 1796619840,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Economists expect back-to-back rate hikes from Federal Reserve, FT poll shows",
+      "link": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+      "timestamp": 1796619698,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "The bond yield that rules the world",
+      "link": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+      "timestamp": 1796619698,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "NFL playoff picture, Week 13: Patriots upset Bills, keep Buffalo from running away with AFC - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7834677/2026/12/06/nfl-playoff-picture-week-13-bills-patriots/",
+      "timestamp": 1796619150,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7834677/2026/12/06/nfl-playoff-picture-week-13-bills-patriots/"
+    },
+    {
+      "source": "AP",
+      "tag": "News",
+      "title": "Thomas Begay, one of the last two surviving Navajo Code Talkers from World War II, has died",
+      "link": "https://apnews.com/article/thomas-begay-dies-navajo-code-talker-17fa913fc3bebf36e46280f9e716046b",
+      "timestamp": 1796619000,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207052256/https://apnews.com/article/thomas-begay-dies-navajo-code-talker-17fa913fc3bebf36e46280f9e716046b"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Tech",
+      "title": "Shares slip in Asia, Nvidia reporting deadline looms",
+      "link": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+      "timestamp": 1796618994,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "LG Energy Suspends Global Battery Output After Cyberattack",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
+      "timestamp": 1796618700,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Trump Offers to Help NYC With Crime After Fatal Subway Attack",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/trump-offers-to-help-nyc-with-crime-after-fatal-subway-attack",
+      "timestamp": 1796617740,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-07/trump-offers-to-help-nyc-with-crime-after-fatal-subway-attack"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Finance",
+      "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans",
+      "link": "https://www.reuters.com/legal/litigation/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-2026-12-07/",
+      "timestamp": 1796617493,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/legal/litigation/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-2026-12-07/"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Tommy DeVito and the Patriots stun the Bills again. Can they still make noise in the AFC? - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7841345/2026/12/06/bills-patriots-nfl-week-13-score-result-takeaways/",
+      "timestamp": 1796615848,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7841345/2026/12/06/bills-patriots-nfl-week-13-score-result-takeaways/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Finance",
+      "title": "Gold falls as firm dollar shifts focus to Fed meeting",
+      "link": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+      "timestamp": 1796615843,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Hugging Face CEO calls Jensen Huang scandal 'trial by headlines, not really based on facts'",
+      "link": "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/",
+      "timestamp": 1796615637,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7841171/2026/12/06/michigan-coach-kalen-deboer-alabama/?unlocked_article_code=1.V1E.lrYO.G0cqnPnc141y&source=user_shared_article&smid=ta-ios-share",
+      "timestamp": 1796615406,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7841171/2026/12/06/michigan-coach-kalen-deboer-alabama/?unlocked_article_code=1.V1E.lrYO.G0cqnPnc141y&source=user_shared_article&smid=ta-ios-share"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Wall Street begins 23-hour trading",
+      "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+      "timestamp": 1796612960,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "StanChart Restores Mobile Banking Services After Major Outage",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/stanchart-restores-mobile-banking-services-after-major-outage",
+      "timestamp": 1796612640,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-07/stanchart-restores-mobile-banking-services-after-major-outage"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Trump administration using $300M TikTok settlement to fund arch: Report",
+      "link": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/",
+      "timestamp": 1796612585,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Japan Says It Will Ramp Up Intelligence After Russian Spy Report",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/japan-says-it-will-ramp-up-intelligence-after-russian-spy-report",
+      "timestamp": 1796611800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-07/japan-says-it-will-ramp-up-intelligence-after-russian-spy-report"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "timestamp": 1796609640,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
+      "link": "https://www.reuters.com/business/fbi-investigating-alice-huang-foreign-agent-violations-cbs-news-reports-2026-12-07/",
+      "timestamp": 1796609504,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/fbi-investigating-alice-huang-foreign-agent-violations-cbs-news-reports-2026-12-07/"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+      "link": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews",
+      "timestamp": 1796608800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+      "timestamp": 1796608200,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1796607152,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207040811/https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1796606404,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+      "timestamp": 1796606327,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207020059/https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "timestamp": 1796605521,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207011937/https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Chargers, Dolphins become first NFL teams eliminated from playoff contention - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7842544/2026/12/06/chargers-dolphins-eliminated-nfl-playoff-contention/",
+      "timestamp": 1796605045,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7842544/2026/12/06/chargers-dolphins-eliminated-nfl-playoff-contention/"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Hospital bosses given one month to draw up plans to end corridor care",
+      "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1796604987,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1796604321,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207045846/https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
+      "link": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
+      "timestamp": 1796603618,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "link": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+      "timestamp": 1796603100,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207053424/https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Capito predicts Schumer will 'go out big'",
+      "link": "https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/",
+      "timestamp": 1796602244,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Why reading to kids can boost their life chances",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1796602126,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "A Wartime Middle East Is Learning the Limits of American Power",
+      "link": "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5?mod=rss_worldnews",
+      "timestamp": 1796601600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207013335/https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5?mod=rss_worldnews"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Tech",
+      "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+      "link": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
+      "timestamp": 1796601600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261207013510/https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main"
+    },
     {
       "source": "The Hill",
       "tag": "Politics",
@@ -29,6 +371,15 @@
       "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
     },
     {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1796597519,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261206230711/https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "source": "Axios",
       "tag": "Politics",
       "title": "Why the GOP presidential primary is a \"jump ball\"",
@@ -47,13 +398,22 @@
       "archive_url": "http://web.archive.org/web/20261206225117/https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire"
     },
     {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "No jet lag for Brock Purdy as 49ers beat Giants and stay on top in NFC - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7830826/2026/12/06/49ers-giants-takeaways-result-score/",
+      "timestamp": 1796596979,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7830826/2026/12/06/49ers-giants-takeaways-result-score/"
+    },
+    {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
       "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
       "timestamp": 1796596933,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206222649/https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
+      "archive_url": "http://web.archive.org/web/20261207043051/https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
     },
     {
       "source": "Axios",
@@ -71,7 +431,7 @@
       "link": "https://www.axios.com/2026/12/06/ro-khanna-2028-thirstiest-prospect",
       "timestamp": 1796596208,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206231746/https://www.axios.com/2026/12/06/ro-khanna-2028-thirstiest-prospect"
+      "archive_url": "http://web.archive.org/web/20261207052103/https://www.axios.com/2026/12/06/ro-khanna-2028-thirstiest-prospect"
     },
     {
       "source": "WSJ",
@@ -83,94 +443,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Israel says it killed Hamas commander in Gaza strike",
-      "link": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
-      "timestamp": 1796595542,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Politics",
-      "title": "Eisenkot Tells Israeli President He Has Partners for Government",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government",
-      "timestamp": 1796595299,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-      "timestamp": 1796595163,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
-    },
-    {
-      "source": "AP",
-      "tag": "World",
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "link": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
-      "timestamp": 1796594760,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206203101/https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "This week on the Hill: Lawmakers race to meet government funding deadline",
-      "link": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/",
-      "timestamp": 1796594400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World",
-      "link": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/",
-      "timestamp": 1796594400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Scott wants to 'turn New York red' after Schumer retirement",
-      "link": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/",
-      "timestamp": 1796594357,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/"
-    },
-    {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
       "link": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html",
       "timestamp": 1796593910,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206222746/https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
-      "link": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
-      "timestamp": 1796593800,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206225450/https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7841171/2026/12/06/michigan-coach-kalen-deboer-alabama/?unlocked_article_code=1.V1E.lrYO.G0cqnPnc141y&source=user_shared_article&smid=ta-ios-share",
-      "timestamp": 1796593711,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7841171/2026/12/06/michigan-coach-kalen-deboer-alabama/?unlocked_article_code=1.V1E.lrYO.G0cqnPnc141y&source=user_shared_article&smid=ta-ios-share"
+      "archive_url": "http://web.archive.org/web/20261207043014/https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html"
     },
     {
       "source": "BBC",
@@ -188,34 +467,7 @@
       "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "timestamp": 1796593369,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206224055/https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-      "link": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
-      "timestamp": 1796593204,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say",
-      "link": "https://www.reuters.com/world/india/carney-plans-attend-modi-rally-toronto-sources-say-2026-12-06/",
-      "timestamp": 1796591263,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/india/carney-plans-attend-modi-rally-toronto-sources-say-2026-12-06/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
-      "timestamp": 1796591040,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says"
+      "archive_url": "http://web.archive.org/web/20261207051759/https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
     },
     {
       "source": "TechCrunch",
@@ -227,22 +479,13 @@
       "archive_url": "http://web.archive.org/web/20261206214042/https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
     },
     {
-      "source": "Bloomberg",
-      "tag": "World",
-      "title": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
-      "timestamp": 1796590594,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire"
-    },
-    {
       "source": "NPR",
       "tag": "World",
       "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
       "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
       "timestamp": 1796590017,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206204816/https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+      "archive_url": "http://web.archive.org/web/20261207004823/https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
     },
     {
       "source": "WSJ",
@@ -250,17 +493,8 @@
       "title": "Israeli Opposition Agrees to Form Government That Will Oust Netanyahu",
       "link": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
       "timestamp": 1796589720,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
-      "link": "https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/",
-      "timestamp": 1796589103,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206172838/https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06"
+      "archive_url": "http://web.archive.org/web/20261207013344/https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews"
     },
     {
       "source": "NYT Politics",
@@ -269,7 +503,7 @@
       "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
       "timestamp": 1796589080,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206232019/https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html"
+      "archive_url": "http://web.archive.org/web/20261207032233/https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html"
     },
     {
       "source": "TechCrunch",
@@ -281,22 +515,13 @@
       "archive_url": "http://web.archive.org/web/20261206224941/https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
     },
     {
-      "source": "Reuters",
-      "tag": "Tech",
-      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "timestamp": 1796588944,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206214428/https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-    },
-    {
       "source": "AP",
       "tag": "World",
       "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
       "link": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da",
       "timestamp": 1796588280,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206165922/https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da"
+      "archive_url": "http://web.archive.org/web/20261207004111/https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da"
     },
     {
       "source": "WSJ",
@@ -308,31 +533,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Tottenham 1 Arsenal 1: Big January window for Arteta? How good was Kudus goal (and celebration)? - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7836893/2026/12/06/tottenham-arsenal-kudus-arteta/",
-      "timestamp": 1796587430,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7836893/2026/12/06/tottenham-arsenal-kudus-arteta/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
-      "timestamp": 1796587200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle"
-    },
-    {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
       "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
       "timestamp": 1796587086,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206221939/https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html"
+      "archive_url": "http://web.archive.org/web/20261207022103/https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html"
     },
     {
       "source": "Axios",
@@ -350,34 +557,16 @@
       "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
       "timestamp": 1796586828,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206211236/https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html"
+      "archive_url": "http://web.archive.org/web/20261207011410/https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html"
     },
     {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-      "link": "https://www.reuters.com/world/middle-east/israels-eisenkot-announces-new-government-set-unseat-netanyahu-2026-12-06/",
-      "timestamp": 1796584982,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/israels-eisenkot-announces-new-government-set-unseat-netanyahu-2026-12-06/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "US-registered government plane leaves Moscow after brief stop, flight data show",
-      "link": "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06/",
-      "timestamp": 1796584642,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206180710/https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06/"
-    },
-    {
-      "source": "Reuters",
+      "source": "AP",
       "tag": "Politics",
-      "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
-      "link": "https://www.reuters.com/world/eu-foreign-policy-chief-says-trumps-envoy-kushner-takes-in-russias-narratives-2026-12-06/",
-      "timestamp": 1796584329,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/eu-foreign-policy-chief-says-trumps-envoy-kushner-takes-in-russias-narratives-2026-12-06/"
+      "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
+      "link": "https://apnews.com/article/trump-vance-rubio-2028-republican-presidential-election-fd6008cbe5e5684a2f71766baf17563a",
+      "timestamp": 1796585040,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261206162854/https://apnews.com/article/trump-vance-rubio-2028-republican-presidential-election-fd6008cbe5e5684a2f71766baf17563a"
     },
     {
       "source": "The Verge",
@@ -386,16 +575,7 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "timestamp": 1796584319,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206191930/https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1796582769,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261207051747/https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
     {
       "source": "AP",
@@ -404,7 +584,7 @@
       "link": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201",
       "timestamp": 1796582580,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206123841/https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201"
+      "archive_url": "http://web.archive.org/web/20261207043122/https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201"
     },
     {
       "source": "The Athletic",
@@ -425,15 +605,6 @@
       "archive_url": "http://web.archive.org/web/20261206185214/https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
     },
     {
-      "source": "Bloomberg",
-      "tag": "World",
-      "title": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25",
-      "timestamp": 1796580526,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-06/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25"
-    },
-    {
       "source": "Axios",
       "tag": "Politics",
       "title": "Chuck Schumer won't seek reelection in 2028",
@@ -449,25 +620,7 @@
       "link": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
       "timestamp": 1796580424,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206225021/https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
-      "link": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
-      "timestamp": 1796579865,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206194338/https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
-      "link": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0",
-      "timestamp": 1796579460,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206203300/https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0"
+      "archive_url": "http://web.archive.org/web/20261207052026/https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
     },
     {
       "source": "Ars Technica",
@@ -494,25 +647,7 @@
       "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
       "timestamp": 1796576700,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206174118/https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1796575533,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206191819/https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
-      "timestamp": 1796575303,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206234502/https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html"
+      "archive_url": "http://web.archive.org/web/20261207022656/https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/?"
     },
     {
       "source": "TechCrunch",
@@ -530,16 +665,7 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "timestamp": 1796574075,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206181518/https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Ocasio-Cortez Gets Warren, Van Hollen Backing for Schumer’s Seat",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/aoc-gets-warren-van-hollen-backing-to-succeed-schumer-in-senate",
-      "timestamp": 1796574071,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-06/aoc-gets-warren-van-hollen-backing-to-succeed-schumer-in-senate"
+      "archive_url": "http://web.archive.org/web/20261207001600/https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     },
     {
       "source": "TechCrunch",
@@ -560,24 +686,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main"
     },
     {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "StanChart suffers digital outage while upgrading security systems",
-      "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
-      "timestamp": 1796571580,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206185755/https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1796569243,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206194607/https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "WSJ",
       "tag": "Finance",
       "title": "Stock Funds Are Up 7% as the Year Nears End",
@@ -594,15 +702,6 @@
       "timestamp": 1796568935,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261206145902/https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    },
-    {
-      "source": "BBC",
-      "tag": "Tech",
-      "title": "Business secretary warns against laws to slow AI development",
-      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1796568217,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206160935/https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "AP",
@@ -629,16 +728,7 @@
       "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
       "timestamp": 1796566236,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206210526/https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Police probe part of Lucy Letby investigation",
-      "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1796565973,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261207025248/https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
     },
     {
       "source": "The Verge",
@@ -648,15 +738,6 @@
       "timestamp": 1796565600,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261206171934/https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Two men arrested after girl dies crossing Channel",
-      "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1796564910,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "NPR Politics",
@@ -674,7 +755,7 @@
       "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
       "timestamp": 1796562000,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206171934/https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
+      "archive_url": "http://web.archive.org/web/20261207053441/https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
     },
     {
       "source": "NPR",
@@ -683,7 +764,7 @@
       "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
       "timestamp": 1796560724,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206191840/https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models"
+      "archive_url": "http://web.archive.org/web/20261207054838/https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models"
     },
     {
       "source": "NPR",
@@ -695,13 +776,22 @@
       "archive_url": "http://web.archive.org/web/20261206135314/https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
     },
     {
+      "source": "AP",
+      "tag": "News",
+      "title": "Nepal returns remains of 10 flood victims to families after DNA matches",
+      "link": "https://apnews.com/article/nepal-flood-dead-bodies-recovered-037e70a431bac42c0cae7be13f83740b",
+      "timestamp": 1796559720,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261206132052/https://apnews.com/article/nepal-flood-dead-bodies-recovered-037e70a431bac42c0cae7be13f83740b"
+    },
+    {
       "source": "Ars Technica",
       "tag": "Tech",
       "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
       "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
       "timestamp": 1796559342,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206223307/https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+      "archive_url": "http://web.archive.org/web/20261207055522/https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
     },
     {
       "source": "The Athletic",
@@ -713,22 +803,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7838725/2026/12/05/wake-forest-miami-acc-championship-game-lopez-mensah/"
     },
     {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "The US Fed should hold its nerve on inflation",
-      "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
-      "timestamp": 1796558407,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1"
-    },
-    {
       "source": "NPR",
       "tag": "News",
       "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
       "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
       "timestamp": 1796558400,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206120616/https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas"
+      "archive_url": "http://web.archive.org/web/20261207004838/https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas"
     },
     {
       "source": "WIRED",
@@ -736,17 +817,8 @@
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
       "timestamp": 1796558400,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206222830/https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Believe it, again: Indiana wins back-to-back Big Ten championships to return to CFP - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7839563/2026/12/05/indiana-ucla-big-ten-championship-score-recap/",
-      "timestamp": 1796558400,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7839563/2026/12/05/indiana-ucla-big-ten-championship-score-recap/"
+      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     },
     {
       "source": "WSJ",
@@ -773,7 +845,7 @@
       "link": "https://www.wired.com/gallery/the-best-space-heaters/",
       "timestamp": 1796556600,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261201082344/https://www.wired.com/gallery/the-best-space-heaters/"
+      "archive_url": "http://web.archive.org/web/20261207043145/https://www.wired.com/gallery/the-best-space-heaters/"
     },
     {
       "source": "WIRED",
@@ -783,6 +855,15 @@
       "timestamp": 1796555100,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261206125216/https://www.wired.com/review/akai-mpc-sample/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "A Wall Street flame-thrower learns the art of diplomacy",
+      "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
+      "timestamp": 1796554807,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1"
     },
     {
       "source": "WIRED",
@@ -799,8 +880,8 @@
       "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
       "link": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
       "timestamp": 1796553000,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261206104602/https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
     },
     {
       "source": "WSJ",
@@ -848,15 +929,6 @@
       "archive_url": "http://web.archive.org/web/20261206230041/https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Andoni Iraola has got a lot right at Liverpool. He got it all wrong against Chelsea - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7838191/2026/12/06/andoni-iraola-liverpool-chelsea-column/",
-      "timestamp": 1796547360,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7838191/2026/12/06/andoni-iraola-liverpool-chelsea-column/"
-    },
-    {
       "source": "WSJ",
       "tag": "World",
       "title": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
@@ -864,24 +936,6 @@
       "timestamp": 1796547000,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "World",
-      "title": "China’s EV triumph hammers Germany’s once-mighty unions",
-      "link": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
-      "timestamp": 1796533369,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Tech",
-      "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
-      "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
-      "timestamp": 1796533269,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206225115/https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1"
     },
     {
       "source": "WSJ",
@@ -902,22 +956,13 @@
       "archive_url": "http://web.archive.org/web/20261206140252/https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
     },
     {
-      "source": "AP",
-      "tag": "News",
-      "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-      "link": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487",
-      "timestamp": 1796516580,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206103400/https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
-    },
-    {
       "source": "The Verge",
       "tag": "Tech",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "timestamp": 1796510807,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206121540/https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+      "archive_url": "http://web.archive.org/web/20261207033333/https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
     },
     {
       "source": "NPR Politics",
@@ -929,22 +974,13 @@
       "archive_url": "http://web.archive.org/web/20261205235046/https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
     },
     {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "timestamp": 1796504157,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206193928/https://www.theverge.com/tech/1050940/yo-social-app-back"
-    },
-    {
       "source": "Ars Technica",
       "tag": "Tech",
       "title": "US official: China tested a new kind of space weapon nobody else has",
       "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
       "timestamp": 1796502272,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206223327/https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+      "archive_url": "http://web.archive.org/web/20261207022637/https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
     },
     {
       "source": "TechCrunch",
@@ -963,24 +999,6 @@
       "timestamp": 1796498833,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261206005925/https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
-      "link": "https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2?mod=rss_worldnews",
-      "timestamp": 1796497200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2?mod=rss_worldnews"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says",
-      "link": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
-      "timestamp": 1796487720,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261205190107/https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews"
     },
     {
       "source": "WIRED",
@@ -1016,7 +1034,7 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "timestamp": 1796424723,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206223329/https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+      "archive_url": "http://web.archive.org/web/20261207000800/https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
     },
     {
       "source": "Ars Technica",
@@ -1034,7 +1052,7 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
       "timestamp": 1796418727,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261206131434/https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+      "archive_url": "http://web.archive.org/web/20261207022617/https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
     },
     {
       "source": "MIT Tech Review",
@@ -1044,15 +1062,6 @@
       "timestamp": 1796389800,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261204132543/https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Tech",
-      "title": "Nvidia Shares Lead Renewed Slide in Tech Stocks",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
-      "timestamp": 1796379705,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main"
     },
     {
       "source": "MIT Tech Review",
