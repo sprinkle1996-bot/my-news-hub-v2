@@ -1,140 +1,707 @@
 {
-  "updated_at": "2026-12-17T13:57:45.948876+00:00",
+  "updated_at": "2026-12-17T18:52:38.716636+00:00",
   "articles": [
     {
-      "source": "BBC",
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Live updates: Senate votes on override of Trump veto; Lutnick clashes with Senate Republicans, Democrats",
+      "link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+      "timestamp": 1797533493,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Pirro slams alleged 'debanking' over politics, religion",
+      "link": "https://thehill.com/homenews/administration/6288520-pirro-accuses-banks-political-discrimination/",
+      "timestamp": 1797533487,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6288520-pirro-accuses-banks-political-discrimination/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Lawmakers pass 15-year ban on Chinese cars",
+      "link": "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/",
+      "timestamp": 1797533272,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Google, Anthropic, OpenAI sued by Republican, Democrat AGs",
+      "link": "https://thehill.com/opinion/lindseys-lens/6288581-attorneys-general-ai-safety-lawsuit/",
+      "timestamp": 1797533207,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/lindseys-lens/6288581-attorneys-general-ai-safety-lawsuit/"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "AG Blanche says he has no knowledge on Alice Huang indictment",
+      "link": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+      "timestamp": 1797533186,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "timestamp": 1797533185,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+    },
+    {
+      "source": "WSJ",
       "tag": "World",
-      "title": "What's in the prime minister's 10-year plan?",
-      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797515350,
+      "title": "Saudi-Owned Vessel Sinks After Being Attacked Off East Africa",
+      "link": "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b?mod=rss_worldnews",
+      "timestamp": 1797533100,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b?mod=rss_worldnews"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "timestamp": 1797532971,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Espaillat floats potential 2028 rematch against Avila Chevalier",
+      "link": "https://thehill.com/homenews/house/6288443-adriano-espaillat-potential-2028-rematch/",
+      "timestamp": 1797532937,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/house/6288443-adriano-espaillat-potential-2028-rematch/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Trump proposes 'Epstein Victims Bill of Rights' after vetoing latest bill on files",
+      "link": "https://thehill.com/homenews/administration/6288541-trump-epstein-victims-bill-of-rights-files-veto-override/",
+      "timestamp": 1797532920,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6288541-trump-epstein-victims-bill-of-rights-files-veto-override/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "House adds voting day week of Christmas as GOP scrambles to pass bills",
+      "link": "https://thehill.com/homenews/house/6288545-house-scheduled-monday-vote/",
+      "timestamp": 1797532769,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/house/6288545-house-scheduled-monday-vote/"
     },
     {
       "source": "NYT Politics",
       "tag": "Politics",
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest",
-      "timestamp": 1797515340,
+      "title": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
+      "timestamp": 1797532625,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest"
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html"
     },
     {
-      "source": "NYT Politics",
+      "source": "Axios",
       "tag": "Politics",
-      "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-      "timestamp": 1797515249,
+      "title": "DOJ will sue if Congress overrides Epstein file veto, AG Blanche says",
+      "link": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-todd-blanche",
+      "timestamp": 1797532595,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217110221/https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html"
+      "archive_url": "http://web.archive.org/web/20261217183523/https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-todd-blanche"
     },
     {
       "source": "TechCrunch",
       "tag": "Tech",
-      "title": "Cybersecurity leaders are not alright",
-      "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
-      "timestamp": 1797515100,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Republicans knock 'terrible' Trump Epstein bill veto",
-      "link": "https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/",
-      "timestamp": 1797514604,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-      "timestamp": 1797514495,
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "timestamp": 1797532177,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217122103/https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Democrats should honor Warren Buffett’s legacy by taxing the wealthy",
-      "link": "https://thehill.com/opinion/congress-blog/economy-budget/6285119-democrats-should-honor-warren-buffetts-legacy-by-taxing-the-wealthy/",
-      "timestamp": 1797514200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/congress-blog/economy-budget/6285119-democrats-should-honor-warren-buffetts-legacy-by-taxing-the-wealthy/"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "timestamp": 1797514200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Read: Trump Epstein Files Transparency Act II veto statement",
-      "link": "https://thehill.com/homenews/administration/6287043-read-donald-trump-veto-epstein-files-transparency-act-2/",
-      "timestamp": 1797513861,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6287043-read-donald-trump-veto-epstein-files-transparency-act-2/"
+      "archive_url": "http://web.archive.org/web/20261217184121/https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
     },
     {
       "source": "BBC",
       "tag": "World",
-      "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
-      "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797513796,
+      "title": "How MI5 stopped an Iran 'assassination' plot in London",
+      "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797532089,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss"
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NPR",
+      "tag": "Tech",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "timestamp": 1797531913,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
     },
     {
       "source": "Reuters",
-      "tag": "News",
-      "title": "Poland's Orlen halts gas trading after cyberattack",
-      "link": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/",
-      "timestamp": 1797513721,
+      "tag": "Tech",
+      "title": "Nvidia shares jump as Lutnick defends China chip controls",
+      "link": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/",
+      "timestamp": 1797531850,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217184635/https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "timestamp": 1797531804,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217171008/https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "timestamp": 1797531369,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/"
+      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "Errant Strike Inflames Debate Over Israel’s Controversial Presence in Syria",
+      "link": "https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews",
+      "timestamp": 1797531180,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217151843/https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "timestamp": 1797531145,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "timestamp": 1797531120,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261215160009/https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing",
+      "link": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
+      "timestamp": 1797531114,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217184559/https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "timestamp": 1797530975,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217184515/https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     {
       "source": "WSJ",
       "tag": "World",
       "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
       "link": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
-      "timestamp": 1797513720,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews"
+      "timestamp": 1797530880,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217130651/https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Trump: Historic Red Cross headquarters under consideration for 'library museum'",
-      "link": "https://thehill.com/homenews/administration/6287034-donald-trump-american-red-cross-dc-headquarters-library-museum/",
-      "timestamp": 1797513566,
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "timestamp": 1797530431,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6287034-donald-trump-american-red-cross-dc-headquarters-library-museum/"
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "timestamp": 1797530408,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217184722/https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "timestamp": 1797530229,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217181321/https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows",
+      "link": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/",
+      "timestamp": 1797530040,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217182201/https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Trump fires Tammy Bruce from her UN post",
+      "link": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un",
+      "timestamp": 1797529987,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+      "link": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-settlers-diplomacy-f252edbf75358e1b7fb1c3653579abd6",
+      "timestamp": 1797529860,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217072124/https://apnews.com/article/israel-eisenkot-netanyahu-gaza-settlers-diplomacy-f252edbf75358e1b7fb1c3653579abd6"
     },
     {
       "source": "BBC",
       "tag": "World",
-      "title": "BBC presses PM following plan announcement",
-      "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797513382,
+      "title": "Watch: What's next for Trump after the House overrides his Epstein veto?",
+      "link": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797529728,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217180012/https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+      "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797529705,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss"
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "timestamp": 1797529377,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217181414/https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Politics",
+      "title": "House Overrides Epstein Veto in Republican Rebuke of Trump - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/house-overrides-epstein-veto-in-major-republican-rebuke-of-trump",
+      "timestamp": 1797529241,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/house-overrides-epstein-veto-in-major-republican-rebuke-of-trump"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Trump Said He’d Keep Vetoing the Epstein Bill. That’s Not How It Works.",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html",
+      "timestamp": 1797528985,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217181056/https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "timestamp": 1797528600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217174110/https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797528417,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials",
+      "link": "https://www.wsj.com/world/americas/international-criminal-court-unseals-arrest-warrants-for-two-venezuelan-officials-23436d04?mod=rss_worldnews",
+      "timestamp": 1797528360,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/americas/international-criminal-court-unseals-arrest-warrants-for-two-venezuelan-officials-23436d04?mod=rss_worldnews"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "US House votes overwhelmingly to approve Chinese car ban",
+      "link": "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/",
+      "timestamp": 1797528335,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Politics",
+      "title": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate Panel",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate",
+      "timestamp": 1797528012,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Anthropic reveals trove of biological targets identified by AI",
+      "link": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+      "timestamp": 1797527961,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217184746/https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Does Andy Burnham's 10-year plan add up?",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797527677,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Nvidia Board, Top Attorney Summoned by US Senators to Testify",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify",
+      "timestamp": 1797527502,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "KLM to phase out loyalty programme citing climate concerns",
+      "link": "https://www.reuters.com/sustainability/cop/klm-phase-out-loyalty-programme-citing-climate-concerns-2026-12-17/",
+      "timestamp": 1797527498,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217181549/https://www.reuters.com/sustainability/cop/klm-phase-out-loyalty-programme-citing-climate-concerns-2026-12-17/"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Christmas at the Supreme Court Has Not Always Been Merry",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html",
+      "timestamp": 1797527297,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Tech",
+      "title": "US appeals court overturns $525 million patent verdict against Amazon",
+      "link": "https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/",
+      "timestamp": 1797527275,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "timestamp": 1797526993,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "timestamp": 1797526800,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217174504/https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/"
+    },
+    {
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "timestamp": 1797526800,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217172003/https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "timestamp": 1797526298,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
+      "timestamp": 1797525658,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Why Trump said he vetoed the Epstein files bill",
+      "link": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement",
+      "timestamp": 1797525633,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217184855/https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Micron deepens US chipmaking push with $25 billion New York investment",
+      "link": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+      "timestamp": 1797525586,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217173009/https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+      "timestamp": 1797525298,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217170508/https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Trump’s Epstein Veto Raises Questions About Who He’s Protecting",
+      "link": "https://www.bloomberg.com/opinion/articles/2026-12-17/trump-s-epstein-veto-raises-questions-about-who-he-s-protecting",
+      "timestamp": 1797525278,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/opinion/articles/2026-12-17/trump-s-epstein-veto-raises-questions-about-who-he-s-protecting"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+      "timestamp": 1797525151,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
+      "timestamp": 1797525100,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html",
+      "timestamp": 1797524327,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Trump's Epstein veto overridden by House",
+      "link": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+      "timestamp": 1797523709,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+    },
+    {
+      "source": "NPR Politics",
+      "tag": "Politics",
+      "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+      "timestamp": 1797523701,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217171236/https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+      "timestamp": 1797523200,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217170513/https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "timestamp": 1797522656,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217163154/https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030",
+      "link": "https://apnews.com/article/andy-burnham-10-year-plan-uk-9ff71433bbf3421710e0b4bc1d016329",
+      "timestamp": 1797522420,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217072029/https://apnews.com/article/andy-burnham-10-year-plan-uk-9ff71433bbf3421710e0b4bc1d016329"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "timestamp": 1797522115,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217160151/https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing"
     },
     {
       "source": "Reuters",
       "tag": "World",
-      "title": "UK PM Burnham sets out plan to abolish House of Lords",
-      "link": "https://www.reuters.com/world/uk/uk-pm-burnham-sets-out-plan-abolish-upper-chamber-parliament-2026-12-17/",
-      "timestamp": 1797513146,
+      "title": "Iran hits at least eight oil tankers in a day, sources say",
+      "link": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+      "timestamp": 1797519936,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217135424/https://www.reuters.com/world/uk/uk-pm-burnham-sets-out-plan-abolish-upper-chamber-parliament-2026-12-17/"
+      "archive_url": "http://web.archive.org/web/20261217161412/https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+      "timestamp": 1797519604,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217152056/https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "timestamp": 1797519600,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217153150/https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "GTA VI had the biggest game launch in US history",
+      "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+      "timestamp": 1797519268,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217153149/https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi",
+      "timestamp": 1797519094,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Watch: Key measures in Burnham's 10-year plan",
+      "link": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797518942,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "AP",
+      "tag": "Politics",
+      "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+      "link": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+      "timestamp": 1797517800,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217050144/https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "What's in the prime minister's 10-year plan?",
+      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797517469,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "Clean Cooking Eclipses Climate Change for World Leaders",
+      "link": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews",
+      "timestamp": 1797517320,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217142827/https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "What’s in the Epstein Bill Trump Vetoed?",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
+      "timestamp": 1797516901,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217170611/https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "timestamp": 1797516645,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217142206/https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Tech",
+      "title": "AI’s new model: Breaking windows and then getting paid to fix them",
+      "link": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
+      "timestamp": 1797515359,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217164017/https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Auditor BDO admits error in its own accounts",
+      "link": "https://www.ft.com/content/1eb7b2bc-5f50-482b-8d5a-889392d08420?syn-25a6b1a6=1",
+      "timestamp": 1797513912,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217170527/https://www.ft.com/content/1eb7b2bc-5f50-482b-8d5a-889392d08420?syn-25a6b1a6=1"
     },
     {
       "source": "WIRED",
@@ -152,43 +719,7 @@
       "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "timestamp": 1797513000,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217133716/https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "timestamp": 1797512841,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217133748/https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Finance",
-      "title": "Bank of England wrong-foots investors by holding rates but could move in February",
-      "link": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
-      "timestamp": 1797512791,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217122535/https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Live updates: Lutnick faces Senate Banking buzzsaw; Trump veto sparks override vote",
-      "link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
-      "timestamp": 1797512443,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "timestamp": 1797512422,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217121642/https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html"
+      "archive_url": "http://web.archive.org/web/20261217145252/https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
     },
     {
       "source": "Ars Technica",
@@ -196,98 +727,26 @@
       "title": "Science Corp. is making a \"living\" brain implant",
       "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
       "timestamp": 1797512401,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217134513/https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Why has the US neglected its elite Native American border security unit?",
-      "link": "https://thehill.com/opinion/immigration/6285896-shadow-wolves-improvement-act/",
-      "timestamp": 1797512400,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/immigration/6285896-shadow-wolves-improvement-act/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Inside the mounting signals of possible US military action in Cuba",
-      "link": "https://thehill.com/policy/international/6286934-trump-signals-cuba-military-action/",
-      "timestamp": 1797512400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/international/6286934-trump-signals-cuba-military-action/"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "timestamp": 1797512400,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217131613/https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks"
+      "archive_url": "https://web.archive.org/web/*/https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
     },
     {
       "source": "WSJ",
       "tag": "Finance",
-      "title": "Inside the Top-Secret Production of Blackstone’s Wacky Holiday Video",
+      "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
       "link": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
       "timestamp": 1797512400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217170726/https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main"
     },
     {
-      "source": "Bloomberg",
+      "source": "Financial Times",
       "tag": "Finance",
-      "title": "Bank of England Holds Rates, Says February Hike Is ‘Possible’ - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
-      "timestamp": 1797512307,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "How Congress can override Trump's Epstein files veto",
-      "link": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override",
-      "timestamp": 1797512177,
+      "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
+      "link": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
+      "timestamp": 1797512400,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217130116/https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
-      "link": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/",
-      "timestamp": 1797511675,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217123016/https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/"
-    },
-    {
-      "source": "AP",
-      "tag": "Politics",
-      "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-      "link": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
-      "timestamp": 1797511260,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217050144/https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797510842,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797510545,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217113728/https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261217170030/https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1"
     },
     {
       "source": "Ars Technica",
@@ -305,88 +764,16 @@
       "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
       "timestamp": 1797509604,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217122111/https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-    },
-    {
-      "source": "BBC",
-      "tag": "Politics",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797509584,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217084556/https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797509301,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "World",
-      "title": "Ikea to open up to 300 smaller stores across Europe",
-      "link": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1",
-      "timestamp": 1797509273,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Moderna and Merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump",
-      "link": "https://www.reuters.com/legal/litigation/moderna-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-2026-12-17/",
-      "timestamp": 1797509086,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/legal/litigation/moderna-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-2026-12-17/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/amazon-sells-walled-garden-cloud-technology-to-israel-military",
-      "timestamp": 1797508825,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/amazon-sells-walled-garden-cloud-technology-to-israel-military"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Lutnick faces Congress over Nvidia chip-smuggling allegations",
-      "link": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
-      "timestamp": 1797508807,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217123127/https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
-    },
-    {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "timestamp": 1797508805,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217121049/https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
+      "archive_url": "http://web.archive.org/web/20261217142809/https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
     },
     {
       "source": "NPR",
       "tag": "News",
-      "title": "How to stop trying to fix yourself and unlock contentment",
+      "title": "Forget the resolutions. 5 shifts to unlock joy",
       "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
       "timestamp": 1797508800,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217130623/https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Tesla spent 2026 quietly quitting the car business",
-      "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "timestamp": 1797508800,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217122908/https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
+      "archive_url": "http://web.archive.org/web/20261217170524/https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger"
     },
     {
       "source": "WIRED",
@@ -398,33 +785,6 @@
       "archive_url": "http://web.archive.org/web/20261217121025/https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Merck-Moderna Shot Shows Early Promise in Bladder Cancer - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/merck-moderna-cancer-shot-shows-early-promise-in-bladder-cancer",
-      "timestamp": 1797508696,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/merck-moderna-cancer-shot-shows-early-promise-in-bladder-cancer"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Trump vetoes bill calling for release of more Epstein files",
-      "link": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
-      "timestamp": 1797508477,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217071047/https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
-      "timestamp": 1797507916,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china"
-    },
-    {
       "source": "WIRED",
       "tag": "Tech",
       "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
@@ -432,15 +792,6 @@
       "timestamp": 1797507900,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261217115023/https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Why Trump said he vetoed the Epstein files bill",
-      "link": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement",
-      "timestamp": 1797507128,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217120054/https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
     },
     {
       "source": "WIRED",
@@ -452,40 +803,13 @@
       "archive_url": "http://web.archive.org/web/20261217121044/https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/"
     },
     {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Google is limiting Search results for users who aren’t signed in",
-      "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-      "timestamp": 1797506781,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "World",
-      "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
-      "timestamp": 1797506450,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design"
-    },
-    {
       "source": "WSJ",
       "tag": "Finance",
       "title": "We’re Watching the Wrong Stock Market Target",
       "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
       "timestamp": 1797506160,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
-      "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
-      "timestamp": 1797506100,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/dell-xps-13-vs-macbook-air/"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217112735/https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main"
     },
     {
       "source": "The Athletic",
@@ -495,33 +819,6 @@
       "timestamp": 1797505779,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7866558/2026/12/16/shane-day-chargers-offense-justin-herbert/?unlocked_article_code=1.YVE.lRpg.zF0fDbrozjzd&source=emp_shared_article&smid=ta-ios-share"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "AI Debt Is Becoming Big Enough to Worry About - Bloomberg.com",
-      "link": "https://www.bloomberg.com/opinion/articles/2026-12-17/ai-debt-is-becoming-big-enough-to-worry-about",
-      "timestamp": 1797505229,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/opinion/articles/2026-12-17/ai-debt-is-becoming-big-enough-to-worry-about"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "World",
-      "title": "EU fines TikTok almost €2bn for being too addictive",
-      "link": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
-      "timestamp": 1797505207,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217121705/https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-      "link": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
-      "timestamp": 1797505200,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217115314/https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/"
     },
     {
       "source": "MIT Tech Review",
@@ -534,21 +831,12 @@
     },
     {
       "source": "AP",
-      "tag": "Finance",
-      "title": "Global shares advance and US futures gain after Wall Street rallies to its best day in weeks",
+      "tag": "Tech",
+      "title": "S&P 500 leaps toward one of its best days of the year as Nvidia and other AI stocks rally again",
       "link": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab",
       "timestamp": 1797505053,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261217072047/https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Senate Republicans sharpen their knives for Lutnick",
-      "link": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
-      "timestamp": 1797504439,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217120941/https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia"
     },
     {
       "source": "WSJ",
@@ -558,42 +846,6 @@
       "timestamp": 1797504300,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "EU adopts 22nd package of sanctions against Russia",
-      "link": "https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/",
-      "timestamp": 1797503980,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-      "link": "https://www.reuters.com/world/middle-east/trump-gambles-saudi-nuclear-deal-win-israel-recognition-riyadh-holds-firm-2026-12-17/",
-      "timestamp": 1797503770,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/trump-gambles-saudi-nuclear-deal-win-israel-recognition-riyadh-holds-firm-2026-12-17/"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "NFL Week 15 ATS picks: It’s elimination weekend, and a lot of bad coaches can finally exhale - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7866635/2026/12/17/nfl-week-15-predictions-betting-picks/",
-      "timestamp": 1797503422,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7866635/2026/12/17/nfl-week-15-predictions-betting-picks/"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "How Medicare fails at containing health costs compared with other countries",
-      "link": "https://www.axios.com/2026/12/17/health-care-medicare-high-costs-countries",
-      "timestamp": 1797503405,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/17/health-care-medicare-high-costs-countries"
     },
     {
       "source": "WSJ",
@@ -623,13 +875,13 @@
       "archive_url": "http://web.archive.org/web/20261217103131/https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
     },
     {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "How Democratic governors could test Trump's National Guard deployment",
-      "link": "https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor",
-      "timestamp": 1797502932,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor"
+      "source": "AP",
+      "tag": "Tech",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+      "link": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+      "timestamp": 1797502140,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217075452/https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b"
     },
     {
       "source": "NPR",
@@ -641,81 +893,27 @@
       "archive_url": "http://web.archive.org/web/20261217110418/https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging"
     },
     {
-      "source": "NYT Politics",
+      "source": "NPR Politics",
       "tag": "Politics",
-      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-      "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-      "timestamp": 1797501904,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217125334/https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
-      "timestamp": 1797501864,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217135615/https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "timestamp": 1797501858,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217103929/https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
-    },
-    {
-      "source": "NPR",
-      "tag": "News",
-      "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+      "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
       "timestamp": 1797501600,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261217110431/https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director"
     },
     {
-      "source": "NPR",
-      "tag": "Tech",
-      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-      "timestamp": 1797501600,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217110424/https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
-    },
-    {
-      "source": "NPR",
-      "tag": "News",
-      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-      "timestamp": 1797501600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026"
-    },
-    {
       "source": "NPR Politics",
       "tag": "Politics",
-      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
       "timestamp": 1797501600,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261217105152/https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
     },
     {
-      "source": "WIRED",
-      "tag": "Tech",
-      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "timestamp": 1797501600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/"
-    },
-    {
       "source": "WSJ",
       "tag": "Finance",
-      "title": "Stock Market Today: Nasdaq Futures Jump on Tech Optimism",
+      "title": "Stock Market Today: Nasdaq Jumps Almost 4% on Tech Optimism",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
       "timestamp": 1797500890,
       "archive_available": false,
@@ -729,15 +927,6 @@
       "timestamp": 1797500409,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261217100148/https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/jpmorgan-strategists-see-140-billion-stock-buying-into-year-end",
-      "timestamp": 1797499971,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-17/jpmorgan-strategists-see-140-billion-stock-buying-into-year-end"
     },
     {
       "source": "NPR Politics",
@@ -764,25 +953,25 @@
       "link": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299",
       "timestamp": 1797486600,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217113625/https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
-    },
-    {
-      "source": "NPR Politics",
-      "tag": "Politics",
-      "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-      "timestamp": 1797485169,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217124720/https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+      "archive_url": "http://web.archive.org/web/20261217161649/https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
     },
     {
       "source": "Financial Times",
-      "tag": "Tech",
-      "title": "Can Nvidia remain the central bank of AI?",
-      "link": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
-      "timestamp": 1797485164,
+      "tag": "World",
+      "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
+      "link": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
+      "timestamp": 1797485290,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157"
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Patrick Drahi gives up control of Optimum in $25bn debt restructuring",
+      "link": "https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1",
+      "timestamp": 1797484775,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261217081606/https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1"
     },
     {
       "source": "Financial Times",
@@ -794,33 +983,6 @@
       "archive_url": "http://web.archive.org/web/20261217081414/https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1"
     },
     {
-      "source": "AP",
-      "tag": "World",
-      "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
-      "link": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-settlers-diplomacy-f252edbf75358e1b7fb1c3653579abd6",
-      "timestamp": 1797483660,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217072124/https://apnews.com/article/israel-eisenkot-netanyahu-gaza-settlers-diplomacy-f252edbf75358e1b7fb1c3653579abd6"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "BP just made itself a more attractive takeover target",
-      "link": "https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1",
-      "timestamp": 1797483616,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "World",
-      "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
-      "link": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
-      "timestamp": 1797483609,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1"
-    },
-    {
       "source": "Financial Times",
       "tag": "Finance",
       "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
@@ -828,15 +990,6 @@
       "timestamp": 1797483609,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "timestamp": 1797483204,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217112308/https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
     },
     {
       "source": "WSJ",
@@ -848,42 +1001,6 @@
       "archive_url": "http://web.archive.org/web/20261217022136/https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b?mod=rss_worldnews"
     },
     {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "timestamp": 1797470721,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217014212/https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "timestamp": 1797469762,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217043715/https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/?"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "timestamp": 1797466918,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217015359/https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "A Ukrainian Lieutenant’s Choice: Brave the Kill Zone, or Watch Two Men Die",
-      "link": "https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews",
-      "timestamp": 1797465600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews"
-    },
-    {
       "source": "AP",
       "tag": "News",
       "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
@@ -891,15 +1008,6 @@
       "timestamp": 1797465060,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261216233050/https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00"
-    },
-    {
-      "source": "NPR Politics",
-      "tag": "Politics",
-      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-      "timestamp": 1797461826,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217085444/https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support"
     },
     {
       "source": "WSJ",
@@ -911,42 +1019,6 @@
       "archive_url": "http://web.archive.org/web/20261217082123/https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main"
     },
     {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-      "timestamp": 1797460804,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216224124/https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "timestamp": 1797460249,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216224202/https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "Canada Says Shooting on U.S. Consulate Bears ‘Hallmarks of Iranian Tradecraft’",
-      "link": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews",
-      "timestamp": 1797458220,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217082032/https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews"
-    },
-    {
-      "source": "AP",
-      "tag": "Tech",
-      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-      "link": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
-      "timestamp": 1797456660,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217132243/https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27"
-    },
-    {
       "source": "WSJ",
       "tag": "Finance",
       "title": "Tech Stocks Bounce Back",
@@ -956,94 +1028,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main"
     },
     {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
-      "link": "https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews",
-      "timestamp": 1797454080,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "timestamp": 1797453000,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216210550/https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "timestamp": 1797452516,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216204356/https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
-    },
-    {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "timestamp": 1797450415,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216202137/https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
-    },
-    {
       "source": "The Athletic",
       "tag": "Sports",
       "title": "NFL spread, straight-up picks: Packers, 49ers, Seahawks top Week 15 confidence rankings - The New York Times",
       "link": "https://www.nytimes.com/athletic/7868192/2026/12/16/nfl-spread-straight-up-picks-confidence-packers-49ers-seahawks-week-15/",
       "timestamp": 1797448739,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217020441/https://www.nytimes.com/athletic/7868192/2026/12/16/nfl-spread-straight-up-picks-confidence-packers-49ers-seahawks-week-15"
-    },
-    {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "timestamp": 1797446854,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217134724/https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
-    },
-    {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "timestamp": 1797443350,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261217134706/https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-    },
-    {
-      "source": "AP",
-      "tag": "World",
-      "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
-      "link": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968",
-      "timestamp": 1797440880,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216130248/https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968"
-    },
-    {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "timestamp": 1797434096,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216152141/https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "How Georgia handled a coach’s online activity with minors: ‘This will never go public’ - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7866005/2026/12/16/patrick-henner-georgia-cross-country-instagram/",
-      "timestamp": 1797431277,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216190438/https://www.nytimes.com/athletic/7866005/2026/12/16/patrick-henner-georgia-cross-country-instagram"
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7868192/2026/12/16/nfl-spread-straight-up-picks-confidence-packers-49ers-seahawks-week-15/"
     },
     {
       "source": "MIT Tech Review",
@@ -1052,7 +1043,7 @@
       "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "timestamp": 1797430200,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216151621/https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+      "archive_url": "http://web.archive.org/web/20261217174657/https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
     },
     {
       "source": "MIT Tech Review",
@@ -1061,7 +1052,7 @@
       "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "timestamp": 1797429600,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216141802/https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      "archive_url": "http://web.archive.org/web/20261217174705/https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     },
     {
       "source": "MIT Tech Review",
@@ -1070,7 +1061,7 @@
       "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "timestamp": 1797427800,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216135422/https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+      "archive_url": "http://web.archive.org/web/20261217174620/https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
     },
     {
       "source": "MIT Tech Review",
@@ -1080,15 +1071,6 @@
       "timestamp": 1797426000,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261216154559/https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
-      "link": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
-      "timestamp": 1797300000,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261216104910/https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews"
     }
   ]
 }
