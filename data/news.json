@@ -1,14 +1,167 @@
 {
-  "updated_at": "2026-12-19T21:34:32.527321+00:00",
+  "updated_at": "2026-12-20T00:26:08.529594+00:00",
   "articles": [
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797725814,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "NYT Politics",
       "tag": "Politics",
-      "title": "Vance Is Jeered During Speech at Conservative Conference",
+      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-      "timestamp": 1797715865,
+      "timestamp": 1797725319,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261220001542/https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Briefings against King over Lords plan must stop, says No 10",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797722486,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+      "timestamp": 1797720939,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219173030/https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Carlson says Trump, Miller 'betrayed' voters",
+      "link": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/",
+      "timestamp": 1797720644,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+      "timestamp": 1797719502,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219235905/https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Politics",
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "link": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/",
+      "timestamp": 1797719339,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+      "link": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+      "timestamp": 1797719288,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+    },
+    {
+      "source": "NPR Politics",
+      "tag": "Politics",
+      "title": "Tense moments at Turning Point USA's 'America Fest'",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
+      "timestamp": 1797719235,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219230441/https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+      "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+      "timestamp": 1797718702,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Jordan to execute three men over deadly church attack, state media says",
+      "link": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/",
+      "timestamp": 1797718061,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+      "link": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9",
+      "timestamp": 1797717900,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219201143/https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "King's Christmas message to come from Highgrove for first time",
+      "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797717749,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "link": "https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/",
+      "timestamp": 1797717678,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+      "link": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
+      "timestamp": 1797717449,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "BYU humbles Curt Cignetti’s Indiana in CFP first round to knock out last season’s champs - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/",
+      "timestamp": 1797717000,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797716941,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "timestamp": 1797716790,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219233834/https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
     },
     {
       "source": "TechCrunch",
@@ -16,8 +169,8 @@
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
       "timestamp": 1797715602,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219214130/https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
     },
     {
       "source": "The Hill",
@@ -27,6 +180,15 @@
       "timestamp": 1797715537,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Roberto De Zerbi: Tottenham denied ‘clear penalty’ in Liverpool loss - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7875387/2026/12/19/roberto-de-zerbi-spurs-liverpool-penalty/",
+      "timestamp": 1797714153,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7875387/2026/12/19/roberto-de-zerbi-spurs-liverpool-penalty/"
     },
     {
       "source": "NPR",
@@ -74,6 +236,15 @@
       "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/"
     },
     {
+      "source": "AP",
+      "tag": "News",
+      "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+      "link": "https://apnews.com/article/weather-snow-rain-christmas-travel-c942ee3c4aee9c25d021020842536f7b",
+      "timestamp": 1797712620,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219185918/https://apnews.com/article/weather-snow-rain-christmas-travel-c942ee3c4aee9c25d021020842536f7b"
+    },
+    {
       "source": "Reuters",
       "tag": "World",
       "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
@@ -81,15 +252,6 @@
       "timestamp": 1797711666,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261219203142/https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Politics",
-      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
-      "link": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/",
-      "timestamp": 1797710983,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
     },
     {
       "source": "TechCrunch",
@@ -101,13 +263,22 @@
       "archive_url": "http://web.archive.org/web/20261219204141/https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     },
     {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-      "link": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
-      "timestamp": 1797709652,
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "timestamp": 1797710400,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly"
+    },
+    {
+      "source": "AP",
+      "tag": "News",
+      "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
+      "link": "https://apnews.com/article/aja-wilson-pregnant-bam-adebayo-baby-8ff4a859c8a9429558b8dd3fb04d166a",
+      "timestamp": 1797708180,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219180450/https://apnews.com/article/aja-wilson-pregnant-bam-adebayo-baby-8ff4a859c8a9429558b8dd3fb04d166a"
     },
     {
       "source": "WSJ",
@@ -128,15 +299,6 @@
       "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/immigration/6289168-democrats-plan-immigration-reform/"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
-      "link": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
-      "timestamp": 1797705808,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/"
-    },
-    {
       "source": "WSJ",
       "tag": "World",
       "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
@@ -144,51 +306,6 @@
       "timestamp": 1797705780,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261219132826/https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews"
-    },
-    {
-      "source": "AP",
-      "tag": "World",
-      "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-      "link": "https://apnews.com/article/france-protests-ban-living-costs-c08e016b4dfd0b7dc234bdb1b4d6c3e7",
-      "timestamp": 1797705240,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219133708/https://apnews.com/article/france-protests-ban-living-costs-c08e016b4dfd0b7dc234bdb1b4d6c3e7"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
-      "link": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
-      "timestamp": 1797704824,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-      "link": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/",
-      "timestamp": 1797704038,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Burchett: ‘If Texas can go blue, Tennessee can’",
-      "link": "https://thehill.com/homenews/state-watch/6292724-burchett-tennessee-gop-shift/",
-      "timestamp": 1797704018,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6292724-burchett-tennessee-gop-shift/"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "BYU humbles Curt Cignetti’s Indiana in CFP first round to knock out last season’s champs - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/",
-      "timestamp": 1797703980,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/"
     },
     {
       "source": "The Verge",
@@ -224,7 +341,7 @@
       "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "timestamp": 1797700960,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219210056/https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261220000028/https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -247,20 +364,11 @@
     {
       "source": "Bloomberg",
       "tag": "Finance",
-      "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
+      "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
       "timestamp": 1797699614,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-      "timestamp": 1797699487,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219173030/https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
+      "archive_url": null
     },
     {
       "source": "Axios",
@@ -281,15 +389,6 @@
       "archive_url": "http://web.archive.org/web/20261219173221/https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "NBA, potential Seattle expansion ownership group still apart on price for franchise - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7874899/2026/12/19/nba-seattle-expansion-team-owners-fee-price/",
-      "timestamp": 1797697842,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7874899/2026/12/19/nba-seattle-expansion-team-owners-fee-price/"
-    },
-    {
       "source": "Bloomberg",
       "tag": "Finance",
       "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg.com",
@@ -305,7 +404,7 @@
       "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
       "timestamp": 1797694458,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219133240/https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
+      "archive_url": "http://web.archive.org/web/20261220000210/https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
     },
     {
       "source": "Axios",
@@ -346,7 +445,7 @@
     {
       "source": "Bloomberg",
       "tag": "Tech",
-      "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com",
+      "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
       "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
       "timestamp": 1797692400,
       "archive_available": true,
@@ -362,22 +461,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
     },
     {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-      "link": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/",
-      "timestamp": 1797689855,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219133724/https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/"
-    },
-    {
       "source": "Bloomberg",
       "tag": "Finance",
-      "title": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run",
+      "title": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2M4Um5mTWllV0NfeEtlNjg2YjhNUkNjVy15eFdsNnN1TjZDcFhuRjFrLU5tekdfdWZ6SDJvUGlQR2h3OUpqSVJWUU90dmNYakhWbExXRFhjcmtXNDRYb0dueGU3eUxNWkxlMHJ3c21FNURRakdhYTdOc0lVTG5OdFZSUkhFRE1ydTVsUmVXWUNyRERjdjl1NG9VQ3lxcFhoM0JlVG1lSjJ4SEkzOFhHSg?oc=5",
       "timestamp": 1797689128,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-19/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run"
+      "archive_url": null
     },
     {
       "source": "The Verge",
@@ -386,7 +476,7 @@
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "timestamp": 1797688800,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219141925/https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+      "archive_url": "http://web.archive.org/web/20261220001629/https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
     },
     {
       "source": "The Verge",
@@ -398,13 +488,13 @@
       "archive_url": "http://web.archive.org/web/20261219164732/https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "timestamp": 1797688800,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market"
+      "source": "AP",
+      "tag": "Politics",
+      "title": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats",
+      "link": "https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a",
+      "timestamp": 1797688625,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219143026/https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a"
     },
     {
       "source": "NYT Politics",
@@ -413,16 +503,7 @@
       "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
       "timestamp": 1797687093,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219120451/https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-      "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797686225,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261220000259/https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
     },
     {
       "source": "Reuters",
@@ -440,7 +521,7 @@
       "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "timestamp": 1797685200,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219131409/https://www.theverge.com/tech/1059462/best-things-installer-2026"
+      "archive_url": "http://web.archive.org/web/20261220001537/https://www.theverge.com/tech/1059462/best-things-installer-2026"
     },
     {
       "source": "WIRED",
@@ -448,13 +529,13 @@
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
       "timestamp": 1797685200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261220000416/https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
     },
     {
       "source": "Bloomberg",
       "tag": "Finance",
-      "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace - Bloomberg.com",
+      "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace",
       "link": "https://www.bloomberg.com/news/articles/2026-12-19/florida-s-small-businesses-are-going-bankrupt-at-a-record-pace",
       "timestamp": 1797685200,
       "archive_available": false,
@@ -494,7 +575,7 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "timestamp": 1797682532,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219123110/https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+      "archive_url": "http://web.archive.org/web/20261219233742/https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
     },
     {
       "source": "Axios",
@@ -565,17 +646,8 @@
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
       "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
       "timestamp": 1797678000,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/dune-ai-weapons-warfare/"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797675680,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219125413/https://www.wired.com/story/dune-ai-weapons-warfare/"
     },
     {
       "source": "NYT Politics",
@@ -632,31 +704,22 @@
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7871498/2026/12/18/wake-forest-matt-entz-fresno-state-coach/?unlocked_article_code=1.ZFE.23WJ.1HE51YKBsrvt&source=user_shared_article&smid=ta-ios-share"
     },
     {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-      "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797659822,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7874172/2026/12/18/vancouver-whitecaps-win-mls-cup-new-england-revolution-score-takeaways/",
-      "timestamp": 1797657927,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7874172/2026/12/18/vancouver-whitecaps-win-mls-cup-new-england-revolution-score-takeaways/"
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "The big cultural quiz of 2026",
+      "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
+      "timestamp": 1797656481,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219082622/https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1"
     },
     {
       "source": "Financial Times",
       "tag": "Finance",
-      "title": "The best strong and sweet wines for Christmas 2026",
-      "link": "https://www.ft.com/content/033ba909-9e4d-490e-b81e-414c374cd96d",
-      "timestamp": 1797656744,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219072827/https://www.ft.com/content/033ba909-9e4d-490e-b81e-414c374cd96d"
+      "title": "For a brief moment, a blue bucket promised a more wholesome world",
+      "link": "https://www.ft.com/content/55a2d8b7-437c-41b7-9ade-4e391baae4cd",
+      "timestamp": 1797656441,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/55a2d8b7-437c-41b7-9ade-4e391baae4cd"
     },
     {
       "source": "Financial Times",
@@ -679,15 +742,6 @@
     {
       "source": "Financial Times",
       "tag": "Finance",
-      "title": "Be a Buffett of ideas",
-      "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-      "timestamp": 1797656430,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219070101/https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
       "title": "What kids can learn from their first side hustle",
       "link": "https://www.ft.com/content/8696804e-3dbb-4fcf-95be-7a858c98c3cc?syn-25a6b1a6=1",
       "timestamp": 1797656421,
@@ -696,12 +750,12 @@
     },
     {
       "source": "Financial Times",
-      "tag": "Tech",
-      "title": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial",
-      "link": "https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690",
-      "timestamp": 1797656420,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690"
+      "tag": "Finance",
+      "title": "The best strong and sweet wines for Christmas 2026",
+      "link": "https://www.ft.com/content/033ba909-9e4d-490e-b81e-414c374cd96d",
+      "timestamp": 1797656413,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261219072827/https://www.ft.com/content/033ba909-9e4d-490e-b81e-414c374cd96d"
     },
     {
       "source": "NYT Politics",
@@ -776,24 +830,6 @@
       "archive_url": "http://web.archive.org/web/20261219040030/https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3bf6cee21b34cc00b669b15bfb"
     },
     {
-      "source": "AP",
-      "tag": "World",
-      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "link": "https://apnews.com/article/trump-north-korea-kim-jong-un-55b3f6798eb92913e829684806f891f6",
-      "timestamp": 1797638700,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219114654/https://apnews.com/article/trump-north-korea-kim-jong-un-55b3f6798eb92913e829684806f891f6"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
-      "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797638400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "WSJ",
       "tag": "Finance",
       "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
@@ -830,15 +866,6 @@
       "archive_url": "http://web.archive.org/web/20261219195806/https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
     },
     {
-      "source": "AP",
-      "tag": "World",
-      "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
-      "link": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361",
-      "timestamp": 1797635400,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219021055/https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361"
-    },
-    {
       "source": "NPR Politics",
       "tag": "Politics",
       "title": "The Nvidia scandal is coming for the Trump administration",
@@ -846,15 +873,6 @@
       "timestamp": 1797635259,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261219010207/https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream",
-      "link": "https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-8f98c423241c581129faa9a6b0bb52b4",
-      "timestamp": 1797634560,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219035831/https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-8f98c423241c581129faa9a6b0bb52b4"
     },
     {
       "source": "Ars Technica",
@@ -873,15 +891,6 @@
       "timestamp": 1797633540,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main"
-    },
-    {
-      "source": "AP",
-      "tag": "Politics",
-      "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-      "link": "https://apnews.com/article/jeffries-house-democrats-agenda-d34e282bba04d5ba3f165959ab3c931a",
-      "timestamp": 1797632880,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261218212235/https://apnews.com/article/jeffries-house-democrats-agenda-d34e282bba04d5ba3f165959ab3c931a"
     },
     {
       "source": "Axios",
@@ -935,7 +944,7 @@
       "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
       "timestamp": 1797628004,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219053011/https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+      "archive_url": "http://web.archive.org/web/20261219215929/https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
     },
     {
       "source": "Ars Technica",
@@ -956,15 +965,6 @@
       "archive_url": "http://web.archive.org/web/20261218210118/https://www.axios.com/2026/12/18/schumer-senate-republicans-trump"
     },
     {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "timestamp": 1797622803,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261218210831/https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
-    },
-    {
       "source": "WSJ",
       "tag": "World",
       "title": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
@@ -974,22 +974,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews"
     },
     {
-      "source": "NPR",
+      "source": "NPR Politics",
       "tag": "Politics",
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
       "timestamp": 1797609195,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261219084636/https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
-    },
-    {
-      "source": "NPR Politics",
-      "tag": "Politics",
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-      "timestamp": 1797609134,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261218183448/https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
     },
     {
       "source": "WSJ",
