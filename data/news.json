@@ -1,6 +1,240 @@
 {
-  "updated_at": "2026-12-20T23:45:28.710335+00:00",
+  "updated_at": "2026-12-21T03:51:18.108031+00:00",
   "articles": [
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797823239,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261220211940/https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "Armed Standoffs and Alleged Smears: The Growing Battle Over Corruption in Ukraine",
+      "link": "https://www.wsj.com/world/europe/armed-standoffs-and-alleged-smears-the-growing-battle-over-corruption-in-ukraine-bcddf206?mod=rss_worldnews",
+      "timestamp": 1797822000,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/europe/armed-standoffs-and-alleged-smears-the-growing-battle-over-corruption-in-ukraine-bcddf206?mod=rss_worldnews"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+      "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+      "timestamp": 1797821368,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261221031631/https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "GOP rep on potential US operations in Cuba: 'I'll leave that to Marco Rubio'",
+      "link": "https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/",
+      "timestamp": 1797820941,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign",
+      "link": "https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/",
+      "timestamp": 1797820611,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls",
+      "timestamp": 1797820560,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+      "timestamp": 1797820378,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261221013242/https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Finance",
+      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
+      "timestamp": 1797819660,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261220142103/https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+      "timestamp": 1797819600,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+      "timestamp": 1797819420,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+      "timestamp": 1797819000,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "timestamp": 1797818584,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261221022748/https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Tokyo Condo Price Cuts Hit Record, Surpass Lehman-Era Levels - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/tokyo-condo-price-cuts-hit-record-surpass-lehman-era-levels",
+      "timestamp": 1797818580,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-21/tokyo-condo-price-cuts-hit-record-surpass-lehman-era-levels"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Pitt wins first volleyball national title as Olivia Babcock dominates yet again - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7879071/2026/12/20/pitt-volleyball-national-title-louisville-olivia-babcock/",
+      "timestamp": 1797818410,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7879071/2026/12/20/pitt-volleyball-national-title-louisville-olivia-babcock/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Tech",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "timestamp": 1797818130,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "link": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "timestamp": 1797816674,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "timestamp": 1797815820,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+      "timestamp": 1797815163,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "timestamp": 1797814800,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261221012327/https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Finance",
+      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+      "link": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main",
+      "timestamp": 1797814800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Tech",
+      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "link": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+      "timestamp": 1797814287,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’",
+      "link": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/",
+      "timestamp": 1797812637,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797811942,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NPR",
+      "tag": "Tech",
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "timestamp": 1797811735,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261221003414/https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai"
+    },
+    {
+      "source": "AP",
+      "tag": "Tech",
+      "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+      "link": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
+      "timestamp": 1797811620,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261221031810/https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
+      "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1797810742,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "The Hill",
       "tag": "Politics",
@@ -9,6 +243,15 @@
       "timestamp": 1797808411,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+      "link": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/",
+      "timestamp": 1797807674,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261221003721/https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/"
     },
     {
       "source": "The Hill",
@@ -26,7 +269,7 @@
       "link": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
       "timestamp": 1797807019,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220224335/https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html"
+      "archive_url": "http://web.archive.org/web/20261221004542/https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html"
     },
     {
       "source": "Axios",
@@ -45,24 +288,6 @@
       "timestamp": 1797806406,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Tech",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "link": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-      "timestamp": 1797805980,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7876189/2026/12/20/protect-college-sports-act-passes-senate/?unlocked_article_code=1.ZVE.4OfG.6lob5rwbsqTC&source=emp_shared_article&smid=url-share-ta",
-      "timestamp": 1797805853,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7876189/2026/12/20/protect-college-sports-act-passes-senate/?unlocked_article_code=1.ZVE.4OfG.6lob5rwbsqTC&source=emp_shared_article&smid=url-share-ta"
     },
     {
       "source": "Axios",
@@ -98,16 +323,16 @@
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "timestamp": 1797805155,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220173947/https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261221003434/https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
-      "timestamp": 1797804284,
+      "tag": "World",
+      "title": "China’s Satellite Weapon Accelerates the Militarization of Space - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/features/2026-12-20/space-has-become-the-latest-battleground-between-china-us",
+      "timestamp": 1797804012,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/features/2026-12-20/space-has-become-the-latest-battleground-between-china-us"
     },
     {
       "source": "The Hill",
@@ -143,25 +368,16 @@
       "link": "https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/",
       "timestamp": 1797802617,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220220132/https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/"
+      "archive_url": "http://web.archive.org/web/20261221024353/https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
-      "link": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
-      "timestamp": 1797802559,
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7878536/2026/12/20/protect-college-sports-act-when-rules-effect/",
+      "timestamp": 1797801120,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
-      "timestamp": 1797801787,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches"
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7878536/2026/12/20/protect-college-sports-act-when-rules-effect/"
     },
     {
       "source": "NYT Politics",
@@ -191,40 +407,13 @@
       "archive_url": "http://web.archive.org/web/20261220230300/https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations",
-      "link": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/",
-      "timestamp": 1797799690,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "'Dunesday' movie battle sets Hollywood record",
-      "link": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
-      "timestamp": 1797799338,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
-      "timestamp": 1797798986,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify"
-    },
-    {
       "source": "AP",
-      "tag": "News",
-      "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
-      "link": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8",
-      "timestamp": 1797798120,
+      "tag": "World",
+      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
+      "link": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-violence-c46b560cb621b69afe46182844da4b88",
+      "timestamp": 1797800220,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220174319/https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
+      "archive_url": "http://web.archive.org/web/20261220131058/https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-violence-c46b560cb621b69afe46182844da4b88"
     },
     {
       "source": "NYT Politics",
@@ -248,37 +437,19 @@
       "source": "The Athletic",
       "tag": "Sports",
       "title": "Gary O’Neil sacked by Ipswich Town - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7857255/2026/12/20/gary-oneil-ipswich-manager-sacked/",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVZYWjRzMld4UXZCdjgyeWFreUxmWGFKcUpRdzBzLTdhVlhTMFk3Mnp4SnVQZmFyWXNYNVR0dFNwTXRObE94YnNtR3lWR08xRzFCUC1QSmE0M0wzS29fNTR2clU3WmYwU1BkN1FYRnZkeWF0UVNXNlRyT25KMERtenZDR21ZbF8zeVZqVng3Zw?oc=5",
       "timestamp": 1797796942,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7857255/2026/12/20/gary-oneil-ipswich-manager-sacked/"
+      "archive_url": null
     },
     {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-      "timestamp": 1797796800,
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Why the Protect College Sports Act could be a major blow to college hockey - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7878115/2026/12/20/protect-college-sports-act-hockey/",
+      "timestamp": 1797794120,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-      "link": "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/",
-      "timestamp": 1797796510,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Briefings against King over Lords plan must stop, says No 10",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797793729,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220194924/https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7878115/2026/12/20/protect-college-sports-act-hockey/"
     },
     {
       "source": "NYT Politics",
@@ -290,15 +461,6 @@
       "archive_url": "http://web.archive.org/web/20261220220505/https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-      "timestamp": 1797792395,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders"
-    },
-    {
       "source": "The Athletic",
       "tag": "Sports",
       "title": "Protect College Sports Act passes Senate in overnight flurry, sending bill to President Trump - The Athletic - The New York Times",
@@ -306,15 +468,6 @@
       "timestamp": 1797791820,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7876189/2026/12/20/protect-college-sports-act-passes-senate/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Tech",
-      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
-      "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/",
-      "timestamp": 1797791649,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/"
     },
     {
       "source": "TechCrunch",
@@ -326,13 +479,13 @@
       "archive_url": "http://web.archive.org/web/20261220184058/https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
-      "timestamp": 1797791048,
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7876795/2026/12/20/antti-niemi-blackhawks-death-finnish-goalie/?unlocked_article_code=1.ZVE.lvls.NRdGEtPwN_pj&source=emp_shared_article&smid=url-share-ta",
+      "timestamp": 1797790012,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips"
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7876795/2026/12/20/antti-niemi-blackhawks-death-finnish-goalie/?unlocked_article_code=1.ZVE.lvls.NRdGEtPwN_pj&source=emp_shared_article&smid=url-share-ta"
     },
     {
       "source": "The Verge",
@@ -341,16 +494,7 @@
       "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
       "timestamp": 1797789600,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219165935/https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797789428,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220211940/https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+      "archive_url": "http://web.archive.org/web/20261219234603/https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
     },
     {
       "source": "Axios",
@@ -360,15 +504,6 @@
       "timestamp": 1797788681,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting"
-    },
-    {
-      "source": "AP",
-      "tag": "Tech",
-      "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
-      "link": "https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d",
-      "timestamp": 1797788561,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220170706/https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d"
     },
     {
       "source": "NYT Politics",
@@ -387,15 +522,6 @@
       "timestamp": 1797787594,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261220190410/https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/?"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "‘Dunesday’ Movie Doubleheader Lifts Hollywood to Record Weekend - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/-avengers-doomsday-at-365-million-sets-opening-weekend-record",
-      "timestamp": 1797787158,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-20/-avengers-doomsday-at-365-million-sets-opening-weekend-record"
     },
     {
       "source": "TechCrunch",
@@ -425,15 +551,6 @@
       "archive_url": "http://web.archive.org/web/20261220155537/https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews"
     },
     {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Watch: BBC reports from Hezbollah protest in Beirut",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1797783807,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
@@ -461,24 +578,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation"
     },
     {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "There are two affordability crises",
-      "link": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
-      "timestamp": 1797782401,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Pakistan says four nationals killed in Iran",
-      "link": "https://www.reuters.com/world/asia-pacific/pakistan-says-four-nationals-killed-iran-2026-12-20/",
-      "timestamp": 1797781650,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/asia-pacific/pakistan-says-four-nationals-killed-iran-2026-12-20/"
-    },
-    {
       "source": "Axios",
       "tag": "Politics",
       "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
@@ -488,31 +587,22 @@
       "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
     },
     {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Seahawks escape Eagles to bolster playoff position, as injury spoils Joe Milton III’s big day - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways/",
+      "timestamp": 1797780540,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways/"
+    },
+    {
       "source": "NPR",
       "tag": "Politics",
       "title": "Senate burns the midnight oil in last gasp of 119th Congress",
       "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
       "timestamp": 1797780200,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220153424/https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-      "link": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
-      "timestamp": 1797777011,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220153612/https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "America's competing visions of Jesus enter the AI age",
-      "link": "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood",
-      "timestamp": 1797776143,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood"
+      "archive_url": "http://web.archive.org/web/20261221034626/https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
     },
     {
       "source": "NPR",
@@ -521,7 +611,16 @@
       "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
       "timestamp": 1797775960,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220183419/https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      "archive_url": "http://web.archive.org/web/20261221034628/https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+    },
+    {
+      "source": "AP",
+      "tag": "Tech",
+      "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+      "link": "https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d",
+      "timestamp": 1797775200,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261220170706/https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d"
     },
     {
       "source": "The Verge",
@@ -531,15 +630,6 @@
       "timestamp": 1797775200,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261220141536/https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Finance",
-      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
-      "timestamp": 1797775200,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220142103/https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main"
     },
     {
       "source": "NPR",
@@ -567,15 +657,6 @@
       "timestamp": 1797773603,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-      "timestamp": 1797772336,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html"
     },
     {
       "source": "The Verge",
@@ -632,6 +713,15 @@
       "archive_url": "http://web.archive.org/web/20261220133023/https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main"
     },
     {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "The economics of Manchester United’s decline",
+      "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+      "timestamp": 1797768001,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1"
+    },
+    {
       "source": "WIRED",
       "tag": "Tech",
       "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
@@ -647,7 +737,7 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "timestamp": 1797767955,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220225550/https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      "archive_url": "http://web.archive.org/web/20261221000426/https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     },
     {
       "source": "WIRED",
@@ -656,7 +746,7 @@
       "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
       "timestamp": 1797766200,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220180502/https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
+      "archive_url": "http://web.archive.org/web/20261221000421/https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
     },
     {
       "source": "WIRED",
@@ -723,21 +813,21 @@
     },
     {
       "source": "NPR",
-      "tag": "Politics",
-      "title": "4 million Americans have no vote in Congress. Who represents them?",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-      "timestamp": 1797760800,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220170044/https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
-    },
-    {
-      "source": "NPR",
       "tag": "News",
       "title": "What to know about Trump Accounts — and their $1,000 gift",
       "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
       "timestamp": 1797760800,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261220174104/https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift"
+    },
+    {
+      "source": "NPR",
+      "tag": "Politics",
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "timestamp": 1797760800,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261220170044/https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
     },
     {
       "source": "Financial Times",
@@ -754,17 +844,17 @@
       "title": "Dozens injured in Israel as anti-government protests turn violent",
       "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
       "timestamp": 1797756119,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220090420/https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1"
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1"
     },
     {
-      "source": "NPR",
+      "source": "AP",
       "tag": "Politics",
       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "timestamp": 1797755230,
+      "link": "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf",
+      "timestamp": 1797755640,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220144135/https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+      "archive_url": "http://web.archive.org/web/20261220081251/https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf"
     },
     {
       "source": "AP",
@@ -779,10 +869,10 @@
       "source": "AP",
       "tag": "Politics",
       "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-      "link": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
       "timestamp": 1797748980,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219212159/https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+      "archive_available": false,
+      "archive_url": null
     },
     {
       "source": "NPR Politics",
@@ -792,15 +882,6 @@
       "timestamp": 1797748031,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261220063255/https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Joshua Ajala is the latest West Ham youngster taking his chance under Scott Parker - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7874644/2026/12/20/west-ham-ajala-parker-birmingham-goal/",
-      "timestamp": 1797744045,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7874644/2026/12/20/west-ham-ajala-parker-birmingham-goal/"
     },
     {
       "source": "Financial Times",
@@ -821,15 +902,6 @@
       "archive_url": "http://web.archive.org/web/20261220084026/https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Seahawks escape Eagles to bolster playoff position, as injury spoils Joe Milton III’s big day - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways/",
-      "timestamp": 1797736836,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways/"
-    },
-    {
       "source": "WSJ",
       "tag": "World",
       "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
@@ -848,15 +920,6 @@
       "archive_url": "http://web.archive.org/web/20261220190320/https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
     },
     {
-      "source": "AP",
-      "tag": "Sports",
-      "title": "Wake Forest hires Fresno State’s Matt Entz to replace Jake Dickert as coach",
-      "link": "https://apnews.com/article/wake-forest-matt-entz-football-coach-78ce9e7888d120fb47a408653fd3f789",
-      "timestamp": 1797726840,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219172842/https://apnews.com/article/wake-forest-matt-entz-football-coach-78ce9e7888d120fb47a408653fd3f789"
-    },
-    {
       "source": "NPR Politics",
       "tag": "Politics",
       "title": "Tense moments at Turning Point USA's 'America Fest'",
@@ -873,15 +936,6 @@
       "timestamp": 1797716790,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261220112214/https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "timestamp": 1797715602,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261220165748/https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
     },
     {
       "source": "WSJ",
@@ -908,7 +962,7 @@
       "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
       "timestamp": 1797703200,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261218235812/https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+      "archive_url": "http://web.archive.org/web/20261220010135/https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
     },
     {
       "source": "The Verge",
@@ -917,16 +971,7 @@
       "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
       "timestamp": 1797692400,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219165934/https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "timestamp": 1797692400,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219193223/https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      "archive_url": "http://web.archive.org/web/20261219234601/https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
     },
     {
       "source": "WIRED",
@@ -945,15 +990,6 @@
       "timestamp": 1797682532,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261220103131/https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Tech",
-      "title": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
-      "link": "https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=rss_worldnews",
-      "timestamp": 1797649200,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219112747/https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=rss_worldnews"
     },
     {
       "source": "WSJ",
@@ -999,15 +1035,6 @@
       "timestamp": 1797631171,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261220081825/https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Finance",
-      "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
-      "link": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main",
-      "timestamp": 1797629520,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main"
     },
     {
       "source": "Ars Technica",
@@ -1079,7 +1106,7 @@
       "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "timestamp": 1797505200,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261219112841/https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+      "archive_url": "http://web.archive.org/web/20261220000624/https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
     },
     {
       "source": "MIT Tech Review",
