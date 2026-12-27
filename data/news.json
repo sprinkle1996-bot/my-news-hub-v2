@@ -1,23 +1,338 @@
 {
-  "updated_at": "2026-12-27T16:48:05.990592+00:00",
+  "updated_at": "2026-12-27T21:15:13.007085+00:00",
   "articles": [
+    {
+      "source": "BBC",
+      "tag": "Politics",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798405728,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Elizabeth Holmes has a new legal team",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "timestamp": 1798404397,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "link": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
+      "timestamp": 1798403974,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Trump wants to stop Americans from sending money to Somalia",
+      "link": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+      "timestamp": 1798403709,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Exclusive: Trump warns chip bill could lead to World War III",
+      "link": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "timestamp": 1798403214,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Serbia's Saicic set to win presidential vote-pollster",
+      "link": "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/",
+      "timestamp": 1798402724,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+      "link": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+      "timestamp": 1798402481,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+      "link": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+      "timestamp": 1798401897,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/"
+    },
     {
       "source": "BBC",
       "tag": "World",
       "title": "Two police motorcyclists seriously injured in M40 crash",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798389678,
+      "timestamp": 1798401312,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+      "link": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+      "timestamp": 1798400231,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "timestamp": 1798399942,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
       "source": "BBC",
       "tag": "World",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798398986,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "timestamp": 1798398458,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798398434,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Incorrect hash marks at Superdome required repainting ahead of Cardinals-Saints game - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7891760/2026/12/27/hashmarks-saints-cardinals-superdome-paint-scrub/",
+      "timestamp": 1798398304,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7891760/2026/12/27/hashmarks-saints-cardinals-superdome-paint-scrub/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+      "timestamp": 1798398000,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
+      "timestamp": 1798397378,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798395517,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "US builds up military presence near Cuba as speculation of strike mounts",
+      "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+      "timestamp": 1798395238,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Make the White House Ballroom work for a living",
+      "link": "https://thehill.com/opinion/white-house/6302102-white-house-ballroom-purpose/",
+      "timestamp": 1798394400,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/white-house/6302102-white-house-ballroom-purpose/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Trump seeks to ban remittances from US to Somalia",
+      "link": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/",
+      "timestamp": 1798394115,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798388904,
+      "timestamp": 1798393870,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+      "timestamp": 1798393699,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Whitmer: Election of Democratic women governors shows US is ready for female executives",
+      "link": "https://thehill.com/homenews/state-watch/6303001-whitmer-historic-female-governors/",
+      "timestamp": 1798392582,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6303001-whitmer-historic-female-governors/"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "timestamp": 1798391929,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
+      "link": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/",
+      "timestamp": 1798391485,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia",
+      "timestamp": 1798391466,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Future of US military assistance to Israel in doubt with Trump threats",
+      "link": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
+      "timestamp": 1798390800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
+      "link": "https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/",
+      "timestamp": 1798390800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "timestamp": 1798390800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Finance",
+      "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+      "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+      "timestamp": 1798390140,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Fan groups criticise removal of Belgian flags for Philippe Clement at West Ham - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7891496/2026/12/27/west-ham-norwich-belgian-flags-philippe-clement/",
+      "timestamp": 1798390049,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7891496/2026/12/27/west-ham-norwich-belgian-flags-philippe-clement/"
+    },
+    {
+      "source": "AP",
+      "tag": "News",
+      "title": "One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover",
+      "link": "https://apnews.com/article/american-mall-shooting-police-1ea8bcec5401b6d9bf36e2c3a31a4f3b",
+      "timestamp": 1798389378,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261227160650/https://apnews.com/article/american-mall-shooting-police-1ea8bcec5401b6d9bf36e2c3a31a4f3b"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "link": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0",
+      "timestamp": 1798388950,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0"
+    },
+    {
+      "source": "AP",
+      "tag": "News",
+      "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+      "link": "https://apnews.com/article/cuba-caricom-us-military-intervention-guyana-trininidad-276cb60ce690e4b05964f61d926bd9dd",
+      "timestamp": 1798388950,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/cuba-caricom-us-military-intervention-guyana-trininidad-276cb60ce690e4b05964f61d926bd9dd"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "link": "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c",
+      "timestamp": 1798388950,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c"
+    },
+    {
+      "source": "AP",
+      "tag": "News",
+      "title": "Josh Allen and the Buffalo Bills make a case for being the AFC's best team after beating the Broncos",
+      "link": "https://apnews.com/article/bills-josh-allen-f0e43aad56057ebe4f55c5368374eca0",
+      "timestamp": 1798388950,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/bills-josh-allen-f0e43aad56057ebe4f55c5368374eca0"
     },
     {
       "source": "The Athletic",
@@ -29,22 +344,22 @@
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7887520/2026/12/27/nfl-week-16-what-to-watch/"
     },
     {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798387248,
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Vodafone says it was hit by cyberattack before Christmas",
+      "link": "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/",
+      "timestamp": 1798388121,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/"
     },
     {
-      "source": "The Hill",
+      "source": "Reuters",
       "tag": "Politics",
-      "title": "China can now attack the US from space",
-      "link": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
-      "timestamp": 1798387200,
+      "title": "Haiti omits former president from candidate list for 2027 presidential election",
+      "link": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/",
+      "timestamp": 1798387378,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/"
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
     },
     {
       "source": "TechCrunch",
@@ -56,27 +371,9 @@
       "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
     },
     {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Secret Report Found Air Force Was Unprepared for Iran War",
-      "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-      "timestamp": 1798386800,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Ernst voices concerns about Hegseth’s tenure, treatment of women in military",
-      "link": "https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/",
-      "timestamp": 1798386467,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/"
-    },
-    {
       "source": "BBC",
       "tag": "World",
-      "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
+      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
       "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
       "timestamp": 1798386304,
       "archive_available": false,
@@ -84,21 +381,12 @@
     },
     {
       "source": "Reuters",
-      "tag": "World",
-      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-      "link": "https://www.reuters.com/world/middle-east/iraq-appoints-new-navy-air-defence-commanders-amid-heightened-security-alert-2026-12-27/",
-      "timestamp": 1798386067,
+      "tag": "News",
+      "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+      "link": "https://www.reuters.com/world/slovak-pm-fico-heads-moscow-talks-with-putin-opposition-leader-says-2026-12-27/",
+      "timestamp": 1798385744,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/iraq-appoints-new-navy-air-defence-commanders-amid-heightened-security-alert-2026-12-27/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Sports",
-      "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
-      "link": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/",
-      "timestamp": 1798385012,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/slovak-pm-fico-heads-moscow-talks-with-putin-opposition-leader-says-2026-12-27/"
     },
     {
       "source": "Reuters",
@@ -108,15 +396,6 @@
       "timestamp": 1798383916,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Republicans can still deliver on MAHA if they focus on healthy food, not anti-vax",
-      "link": "https://thehill.com/opinion/healthcare/6277773-republicans-can-still-deliver-on-maha-if-they-focus-on-healthy-food-not-anti-vax/",
-      "timestamp": 1798383600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/healthcare/6277773-republicans-can-still-deliver-on-maha-if-they-focus-on-healthy-food-not-anti-vax/"
     },
     {
       "source": "TechCrunch",
@@ -137,24 +416,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
-      "timestamp": 1798383003,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Finance",
-      "title": "Israel's central bank governor says he will step down early in March",
-      "link": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/",
-      "timestamp": 1798382696,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/"
-    },
-    {
       "source": "WSJ",
       "tag": "World",
       "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
@@ -162,24 +423,6 @@
       "timestamp": 1798382220,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Iran says it will continue nuclear activities 'stronger than before'",
-      "link": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/",
-      "timestamp": 1798380581,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Putin says he has ‘a certain chemistry’ with Trump",
-      "link": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
-      "timestamp": 1798380526,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/"
     },
     {
       "source": "Axios",
@@ -198,24 +441,6 @@
       "timestamp": 1798380109,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798380047,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "The year in space: 2026 was an eventful one",
-      "link": "https://thehill.com/opinion/technology/6299360-artemis-ii-moon-mission-success/",
-      "timestamp": 1798380000,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/technology/6299360-artemis-ii-moon-mission-success/"
     },
     {
       "source": "The Verge",
@@ -238,29 +463,11 @@
     {
       "source": "Bloomberg",
       "tag": "World",
-      "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
-      "timestamp": 1798379430,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "World",
       "title": "Israel Protest Violence Escalates, Putting Eisenkot to Test - Bloomberg.com",
       "link": "https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured",
       "timestamp": 1798378902,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured"
-    },
-    {
-      "source": "AP",
-      "tag": "World",
-      "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-      "link": "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c",
-      "timestamp": 1798378020,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c"
     },
     {
       "source": "NYT Politics",
@@ -272,15 +479,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-      "link": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
-      "timestamp": 1798377229,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
-    },
-    {
       "source": "NPR Politics",
       "tag": "Politics",
       "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
@@ -288,15 +486,6 @@
       "timestamp": 1798376993,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
-      "link": "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/",
-      "timestamp": 1798376983,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/"
     },
     {
       "source": "NPR Politics",
@@ -326,15 +515,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/opinion/articles/2026-12-27/ice-detention-centers-are-a-humanitarian-and-fiscal-disaster"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Don't execute the filibuster: Put it on probation instead",
-      "link": "https://thehill.com/opinion/congress-blog/6299761-senate-filibuster-reform-strategy/",
-      "timestamp": 1798376400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/congress-blog/6299761-senate-filibuster-reform-strategy/"
-    },
-    {
       "source": "NPR",
       "tag": "News",
       "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
@@ -360,15 +540,6 @@
       "timestamp": 1798372800,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wired.com/review/xgody-gimbal-n8-projector/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Iran prioritises military spending as war squeezes finances",
-      "link": "https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/",
-      "timestamp": 1798372209,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/"
     },
     {
       "source": "WIRED",
@@ -414,6 +585,15 @@
       "timestamp": 1798369200,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "What if we all lived to 120?",
+      "link": "https://www.ft.com/content/9263e865-9b86-4fd0-880d-8b740f11b4a0?syn-25a6b1a6=1",
+      "timestamp": 1798369200,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/9263e865-9b86-4fd0-880d-8b740f11b4a0?syn-25a6b1a6=1"
     },
     {
       "source": "WIRED",
@@ -524,15 +704,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port"
     },
     {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Deluxe albums are keeping us hooked - for better or worse",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798356964,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "NPR",
       "tag": "Politics",
       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -540,24 +711,6 @@
       "timestamp": 1798356689,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Why I buy the best winemakers’ cheapest wines",
-      "link": "https://www.ft.com/content/854a0c2a-3f33-482b-bbdf-4d11dfe34901",
-      "timestamp": 1798347755,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/854a0c2a-3f33-482b-bbdf-4d11dfe34901"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Tech",
-      "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
-      "link": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
-      "timestamp": 1798347726,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13"
     },
     {
       "source": "Financial Times",
@@ -570,34 +723,25 @@
     },
     {
       "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-      "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-      "timestamp": 1798347666,
+      "tag": "World",
+      "title": "The Pakistani dramas India can’t stop watching",
+      "link": "https://www.ft.com/content/b4a1c090-87b7-4dae-acb9-0cae65dabe32",
+      "timestamp": 1798347707,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1"
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/b4a1c090-87b7-4dae-acb9-0cae65dabe32"
     },
     {
       "source": "Financial Times",
       "tag": "Finance",
       "title": "As Donald Trump’s watchdogs step back, ambitious AGs step up",
       "link": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1",
-      "timestamp": 1798347621,
+      "timestamp": 1798347707,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1"
     },
     {
-      "source": "Financial Times",
-      "tag": "World",
-      "title": "The Pakistani dramas India can’t stop watching",
-      "link": "https://www.ft.com/content/b4a1c090-87b7-4dae-acb9-0cae65dabe32",
-      "timestamp": 1798347620,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/b4a1c090-87b7-4dae-acb9-0cae65dabe32"
-    },
-    {
-      "source": "NPR",
-      "tag": "News",
+      "source": "NPR Politics",
+      "tag": "Politics",
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
       "timestamp": 1798345520,
@@ -668,42 +812,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7887912/2026/12/26/49ers-chiefs-history-kyle-shanahan-patrick-mahomes/?unlocked_article_code=1.a1E.mUq2.d4azZNuD03Ej&source=emp_shared_article&smid=ta-ios-share"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Photo appears to show Pat Bryant’s knee down before game-ending fumble in Bills-Broncos - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7889586/2026/12/26/pat-bryant-fumble-bills-broncos-knee/",
-      "timestamp": 1798334245,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7889586/2026/12/26/pat-bryant-fumble-bills-broncos-knee/"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "nytimes.com NHL trade matchmaker - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7886137/2026/12/26/nhl-trade-board-matchmaker-malkin-zacha-rakell/?unlocked_article_code=1.a1E.o0I7.hFAGuy-j639O&source=emp_shared_article&smid=ta-ios-share",
-      "timestamp": 1798329916,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7886137/2026/12/26/nhl-trade-board-matchmaker-malkin-zacha-rakell/?unlocked_article_code=1.a1E.o0I7.hFAGuy-j639O&source=emp_shared_article&smid=ta-ios-share"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Korean food is having a global moment but is struggling at home",
-      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798326352,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-      "link": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4",
-      "timestamp": 1798326310,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
-    },
-    {
       "source": "AP",
       "tag": "News",
       "title": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
@@ -711,15 +819,6 @@
       "timestamp": 1798322400,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/dakota-memorial-run-mass-execution-ec925bea72643f417997dfcc51ea3107"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
-      "link": "https://apnews.com/article/denver-broncos-buffalo-bills-bryant-fumble-d8d7d8d1ea223a172085efe5909b9f71",
-      "timestamp": 1798321380,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/denver-broncos-buffalo-bills-bryant-fumble-d8d7d8d1ea223a172085efe5909b9f71"
     },
     {
       "source": "TechCrunch",
@@ -740,15 +839,6 @@
       "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-26-december-2026-d7a6af6987eec5bfa5d93818ef3c0b5a"
     },
     {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "It’s a tough time for influencers",
-      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "timestamp": 1798318598,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
-    },
-    {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
@@ -756,33 +846,6 @@
       "timestamp": 1798316287,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "Josh Allen and the Buffalo Bills make a case for being the AFC's best team after beating the Broncos",
-      "link": "https://apnews.com/article/bills-josh-allen-f0e43aad56057ebe4f55c5368374eca0",
-      "timestamp": 1798313160,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/bills-josh-allen-f0e43aad56057ebe4f55c5368374eca0"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "timestamp": 1798309512,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-    },
-    {
-      "source": "AP",
-      "tag": "World",
-      "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
-      "link": "https://apnews.com/article/uk-fox-hunting-boxing-day-ban-41bfb650ffa091e615229a936e3d3bb9",
-      "timestamp": 1798304566,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/uk-fox-hunting-boxing-day-ban-41bfb650ffa091e615229a936e3d3bb9"
     },
     {
       "source": "WSJ",
@@ -794,15 +857,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
     },
     {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "timestamp": 1798300800,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
-    },
-    {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
@@ -810,15 +864,6 @@
       "timestamp": 1798297230,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "timestamp": 1798297200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
     },
     {
       "source": "NYT Politics",
@@ -848,15 +893,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028"
     },
     {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Congress \"literally can't keep up\" with all the AI bills",
-      "link": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-      "timestamp": 1798286412,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
-    },
-    {
       "source": "The Verge",
       "tag": "Tech",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -864,24 +900,6 @@
       "timestamp": 1798286400,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Americans are arming up for an uncertain 2027",
-      "link": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
-      "timestamp": 1798285809,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
-      "link": "https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history",
-      "timestamp": 1798285209,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history"
     },
     {
       "source": "WSJ",
@@ -936,15 +954,6 @@
       "timestamp": 1798196428,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Tech",
-      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
-      "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
-      "timestamp": 1798194600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main"
     },
     {
       "source": "MIT Tech Review",
