@@ -1,32 +1,491 @@
 {
-  "updated_at": "2026-12-29T18:12:45.368623+00:00",
+  "updated_at": "2026-12-29T23:51:18.649816+00:00",
   "articles": [
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Harris urges Democrats to hold Trump accountable for Cuba strikes",
-      "link": "https://thehill.com/policy/defense/6306202-harris-condemns-trump-cuba-strikes/",
-      "timestamp": 1798567614,
+      "source": "BBC",
+      "tag": "World",
+      "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798587950,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6306202-harris-condemns-trump-cuba-strikes/"
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "timestamp": 1798586685,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229233116/https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "timestamp": 1798586636,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     },
     {
       "source": "The Hill",
       "tag": "Politics",
-      "title": "Hochul proposes raising New York minimum wage in March after delay",
-      "link": "https://thehill.com/homenews/state-watch/6306205-hochul-new-york-minimum-wage-hike/",
-      "timestamp": 1798567450,
+      "title": "Talarico among 4 newcomers on Arms Services panel",
+      "link": "https://thehill.com/newsletters/defense-national-security/6307061-talarico-among-4-newcomers-on-arms-services-panel/",
+      "timestamp": 1798586377,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6306205-hochul-new-york-minimum-wage-hike/"
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/newsletters/defense-national-security/6307061-talarico-among-4-newcomers-on-arms-services-panel/"
     },
     {
       "source": "The Hill",
       "tag": "Politics",
-      "title": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
-      "link": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/",
-      "timestamp": 1798566816,
+      "title": "Rosario Dawson urges ban of pesticide paraquat as Trump tells EPA to expedite review",
+      "link": "https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/",
+      "timestamp": 1798585945,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/"
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Judge says paid access to Trump's social media posts likely unconstitutional",
+      "link": "https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/",
+      "timestamp": 1798585676,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Trump holds Shield of the Americas meeting: What to know",
+      "link": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/",
+      "timestamp": 1798585659,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+      "link": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+      "timestamp": 1798585516,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Schumer unveils new HELP members",
+      "link": "https://thehill.com/newsletters/healthcare/6307021-schumer-unveils-new-help-members/",
+      "timestamp": 1798585218,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/newsletters/healthcare/6307021-schumer-unveils-new-help-members/"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7896223/2026/12/29/anthony-davis-draymond-green-traded-warriors-wizards-blockbuster/",
+      "timestamp": 1798585216,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7896223/2026/12/29/anthony-davis-draymond-green-traded-warriors-wizards-blockbuster/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Trump uses Cuba's proximity to oil shipping as justification",
+      "link": "https://thehill.com/newsletters/energy-environment/6306984-trump-uses-cubas-proximity-to-oil-shipping-as-justification/",
+      "timestamp": 1798584923,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/newsletters/energy-environment/6306984-trump-uses-cubas-proximity-to-oil-shipping-as-justification/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+      "timestamp": 1798584789,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Cuba strikes raise questions for possible Rubio White House bid",
+      "link": "https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/",
+      "timestamp": 1798584598,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+      "timestamp": 1798584576,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229231312/https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+      "link": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_worldnews",
+      "timestamp": 1798584540,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_worldnews"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "White House: US prepared to \"destroy\" space threats",
+      "link": "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy",
+      "timestamp": 1798584345,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/29/white-house-space-national-security-strategy"
+    },
+    {
+      "source": "The Verge",
+      "tag": "Tech",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "timestamp": 1798584281,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+      "link": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+      "timestamp": 1798583035,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229155643/https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "timestamp": 1798582855,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798582338,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
+      "timestamp": 1798582291,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229093358/https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html"
+    },
+    {
+      "source": "NPR Politics",
+      "tag": "Politics",
+      "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+      "timestamp": 1798582255,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "timestamp": 1798582129,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229234114/https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
+    },
+    {
+      "source": "WSJ",
+      "tag": "Finance",
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews",
+      "timestamp": 1798581660,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Two Arizona Air National Guard fighter jets collide on Tucson runway",
+      "link": "https://www.reuters.com/world/us/two-f-16-fighter-jets-collide-arizona-runway-pilots-safe-kvoa-reports-2026-12-29/",
+      "timestamp": 1798581142,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/us/two-f-16-fighter-jets-collide-arizona-runway-pilots-safe-kvoa-reports-2026-12-29/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Zelenskiy says it is absurd for Russia to proclaim solidarity with Cuba while preparing Ukraine strikes",
+      "link": "https://www.reuters.com/world/americas/zelenskiy-says-it-is-absurd-russia-proclaim-solidarity-with-cuba-while-preparing-2026-12-29/",
+      "timestamp": 1798580668,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/americas/zelenskiy-says-it-is-absurd-russia-proclaim-solidarity-with-cuba-while-preparing-2026-12-29/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+      "link": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/",
+      "timestamp": 1798580623,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229220748/https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "Life goes on in Havana the day after",
+      "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+      "timestamp": 1798580484,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229232628/https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+      "link": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
+      "timestamp": 1798579714,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7894261/2026/12/29/sean-mcdermott-bills-2027-coaching-interest/?unlocked_article_code=1.blE.fak-.fu9YcWXYD3ow&source=emp_shared_article&smid=ta-ios-share",
+      "timestamp": 1798579281,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7894261/2026/12/29/sean-mcdermott-bills-2027-coaching-interest/?unlocked_article_code=1.blE.fak-.fu9YcWXYD3ow&source=emp_shared_article&smid=ta-ios-share"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Tech",
+      "title": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+      "timestamp": 1798579132,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "timestamp": 1798576900,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229223457/https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+    },
+    {
+      "source": "BBC",
+      "tag": "World",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798576858,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229224446/https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+      "timestamp": 1798576833,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "Spacewalk to replace faulty pump on ISS successful",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+      "timestamp": 1798576814,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229224424/https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+      "timestamp": 1798576106,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+      "timestamp": 1798575838,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229173755/https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "timestamp": 1798575300,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "Finance",
+      "title": "Six Flags Plans to Tear Down Controversial Roller Coaster",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/six-flags-plans-to-tear-down-shuttered-california-roller-coaster",
+      "timestamp": 1798575094,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/six-flags-plans-to-tear-down-shuttered-california-roller-coaster"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+      "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "timestamp": 1798574517,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229213918/https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "timestamp": 1798574481,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229224526/https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Mexico would consider refuge for Cuban officials, sources say",
+      "link": "https://www.reuters.com/world/americas/mexico-would-consider-refuge-cuban-officials-sources-say-2026-12-29/",
+      "timestamp": 1798573903,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/americas/mexico-would-consider-refuge-cuban-officials-sources-say-2026-12-29/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isolated",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-russia-question-us-justification-for-cuba-strike-at-un",
+      "timestamp": 1798573793,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/china-russia-question-us-justification-for-cuba-strike-at-un"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "timestamp": 1798573470,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Tech",
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+      "link": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+      "timestamp": 1798573279,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+      "link": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+      "timestamp": 1798572626,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+      "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+      "timestamp": 1798572497,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1"
+    },
+    {
+      "source": "AP",
+      "tag": "Finance",
+      "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
+      "link": "https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6",
+      "timestamp": 1798572060,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229045826/https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Tech",
+      "title": "FBI investigates theft of Google’s state of the art AI model",
+      "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+      "timestamp": 1798571489,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229200735/https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html",
+      "timestamp": 1798568838,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229231131/https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html"
+    },
+    {
+      "source": "Ars Technica",
+      "tag": "Tech",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "timestamp": 1798567801,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229212019/https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Politics",
+      "title": "Democrats have limited options to quickly halt Donald Trump’s Cuba campaign",
+      "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+      "timestamp": 1798567209,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229230124/https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Tech",
+      "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+      "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+      "timestamp": 1798566604,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Trump’s reckless trifecta of wars of choice",
+      "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+      "timestamp": 1798566036,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229180757/https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1"
     },
     {
       "source": "NPR",
@@ -34,8 +493,8 @@
       "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
       "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
       "timestamp": 1798565815,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229194500/https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
     },
     {
       "source": "WSJ",
@@ -47,76 +506,13 @@
       "archive_url": "http://web.archive.org/web/20261229180749/https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3?mod=rss_worldnews"
     },
     {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Live updates: Waltz defends Cuba strikes amid criticism at UN Security Council emergency meeting",
-      "link": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/",
-      "timestamp": 1798565403,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "What to know from the UN Security Council's emergency meeting",
-      "link": "https://thehill.com/newsletters/1230-report/6306127-what-to-know-from-the-un-security-councils-emergency-meeting/",
-      "timestamp": 1798565400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/newsletters/1230-report/6306127-what-to-know-from-the-un-security-councils-emergency-meeting/"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-      "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
-      "timestamp": 1798564746,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229173755/https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Tech",
-      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-      "link": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
-      "timestamp": 1798564447,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "Tech",
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-      "timestamp": 1798564155,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229162345/https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Democrats demand halt to any future military action in Cuba",
-      "link": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
-      "timestamp": 1798564034,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
-      "link": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
-      "timestamp": 1798563806,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/"
-    },
-    {
       "source": "Bloomberg",
       "tag": "Tech",
-      "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-      "timestamp": 1798563657,
+      "title": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+      "timestamp": 1798563090,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba"
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications"
     },
     {
       "source": "WSJ",
@@ -134,16 +530,7 @@
       "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
       "timestamp": 1798562673,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229170123/https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-      "timestamp": 1798561882,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+      "archive_url": "http://web.archive.org/web/20261229215343/https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "The Verge",
@@ -155,40 +542,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
     },
     {
-      "source": "Reuters",
-      "tag": "Politics",
-      "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike",
-      "link": "https://www.reuters.com/world/americas/putin-phones-cuban-president-express-solidarity-over-illegal-us-strike-2026-12-29/",
-      "timestamp": 1798561727,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/americas/putin-phones-cuban-president-express-solidarity-over-illegal-us-strike-2026-12-29/"
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798561108,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "TechCrunch",
       "tag": "Tech",
       "title": "Why nuclear startups are supersizing their small modular reactors",
       "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
       "timestamp": 1798561020,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
-      "link": "https://apnews.com/article/pope-leo-vatican-dog-max-chow-pet-a80099b39cb2798825d1251988865d35",
-      "timestamp": 1798560780,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229111853/https://apnews.com/article/pope-leo-vatican-dog-max-chow-pet-a80099b39cb2798825d1251988865d35"
+      "archive_url": "http://web.archive.org/web/20261229164142/https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
     },
     {
       "source": "BBC",
@@ -206,7 +566,7 @@
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "timestamp": 1798560300,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229163023/https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      "archive_url": "http://web.archive.org/web/20261229190420/https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/?"
     },
     {
       "source": "The Verge",
@@ -216,15 +576,6 @@
       "timestamp": 1798560290,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261229165758/https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
-    },
-    {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7894881/2026/12/29/vikings-wr-screen-kevin-oconnell/?unlocked_article_code=1.blE.IpD3.YqwybjN0thMj&source=emp_shared_article&smid=ta-ios-share",
-      "timestamp": 1798560200,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7894881/2026/12/29/vikings-wr-screen-kevin-oconnell/?unlocked_article_code=1.blE.IpD3.YqwybjN0thMj&source=emp_shared_article&smid=ta-ios-share"
     },
     {
       "source": "TechCrunch",
@@ -245,15 +596,6 @@
       "archive_url": "http://web.archive.org/web/20261229171512/https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
     },
     {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-      "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-      "timestamp": 1798559628,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229170839/https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html"
-    },
-    {
       "source": "NPR",
       "tag": "Politics",
       "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
@@ -270,24 +612,6 @@
       "timestamp": 1798559518,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261229160656/https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
-      "link": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
-      "timestamp": 1798559360,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229155643/https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "Spanish king nominates conservative Feijoo for premiership bid",
-      "link": "https://www.reuters.com/world/europe/spanish-king-nominates-conservative-feijoo-premiership-bid-2026-12-29/",
-      "timestamp": 1798559147,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229150616/https://www.reuters.com/world/europe/spanish-king-nominates-conservative-feijoo-premiership-bid-2026-12-29/"
     },
     {
       "source": "TechCrunch",
@@ -326,33 +650,6 @@
       "archive_url": "http://web.archive.org/web/20261229172440/https://www.ft.com/content/3d196191-2a78-4063-93ce-4ee2f0c796ca?syn-25a6b1a6=1"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
-      "timestamp": 1798556799,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure",
-      "link": "https://www.reuters.com/world/middle-east/iran-boosts-arms-cash-iraqi-militia-ally-facing-government-pressure-2026-12-29/",
-      "timestamp": 1798556791,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229173324/https://www.reuters.com/world/middle-east/iran-boosts-arms-cash-iraqi-militia-ally-facing-government-pressure-2026-12-29/"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "timestamp": 1798556400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
-    },
-    {
       "source": "WSJ",
       "tag": "Tech",
       "title": "How Ukrainian Commanders Adapted to the ‘Uncontrolled Chaos’ of Robot Warfare",
@@ -360,24 +657,6 @@
       "timestamp": 1798554720,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/europe/how-ukrainian-commanders-adapted-to-the-uncontrolled-chaos-of-robot-warfare-b907a245?mod=rss_worldnews"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-strikes-cuba",
-      "timestamp": 1798554352,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-strikes-cuba"
-    },
-    {
-      "source": "WSJ",
-      "tag": "Finance",
-      "title": "Oil Futures Little Changed As Market Weighs Iran, Cuba Events",
-      "link": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
-      "timestamp": 1798553820,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews"
     },
     {
       "source": "The Verge",
@@ -398,15 +677,6 @@
       "archive_url": "https://web.archive.org/web/*/https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
     },
     {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798552644,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "The Verge",
       "tag": "Tech",
       "title": "PlayStation has been training AI on your personal data for months",
@@ -416,85 +686,13 @@
       "archive_url": "http://web.archive.org/web/20261229155748/https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Liverpool loan watch - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7872539/2026/12/29/liverpool-loan-watch-djylian-nguessan-expected-to-join-in-january-what-next-for-harvey-elliott/?unlocked_article_code=1.blE.fjfm.hWhZcjesO6H6&source=emp_shared_article&smid=ta-ios-share",
-      "timestamp": 1798552220,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7872539/2026/12/29/liverpool-loan-watch-djylian-nguessan-expected-to-join-in-january-what-next-for-harvey-elliott/?unlocked_article_code=1.blE.fjfm.hWhZcjesO6H6&source=emp_shared_article&smid=ta-ios-share"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "‘Easy Short’ Is Wrong Call for Crude as Risks Persist, Sen Says - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/-easy-short-is-wrong-call-for-crude-as-risks-persist-sen-says",
-      "timestamp": 1798552020,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/-easy-short-is-wrong-call-for-crude-as-risks-persist-sen-says"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "Tech",
-      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism",
-      "timestamp": 1798551571,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Italy to hold off on military aid to Ukraine until after 2027 elections",
-      "link": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
-      "timestamp": 1798550554,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
-      "link": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
-      "timestamp": 1798550349,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1"
-    },
-    {
       "source": "Ars Technica",
       "tag": "Tech",
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
       "timestamp": 1798549218,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "timestamp": 1798549200,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229135725/https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-    },
-    {
-      "source": "The Verge",
-      "tag": "Tech",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "timestamp": 1798549200,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229133409/https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-      "link": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
-      "timestamp": 1798547643,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/"
+      "archive_url": "http://web.archive.org/web/20261229182150/https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
     },
     {
       "source": "NPR",
@@ -512,7 +710,7 @@
       "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
       "timestamp": 1798545615,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229125110/https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+      "archive_url": "http://web.archive.org/web/20261229182214/https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
     },
     {
       "source": "WIRED",
@@ -529,17 +727,8 @@
       "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
       "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
       "timestamp": 1798545600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "World",
-      "title": "Israel Plans One Million Drones in Robotics Warfare Push - Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
-      "timestamp": 1798545493,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261229221321/https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/"
     },
     {
       "source": "NPR Politics",
@@ -547,8 +736,8 @@
       "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
       "link": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba",
       "timestamp": 1798544878,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229124538/https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
     },
     {
       "source": "Financial Times",
@@ -556,8 +745,8 @@
       "title": "Cuba — and Trump’s craving to appear strong",
       "link": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
       "timestamp": 1798544484,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229160207/https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1"
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1"
     },
     {
       "source": "WIRED",
@@ -578,9 +767,9 @@
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "NPR",
-      "tag": "News",
-      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "source": "NPR Politics",
+      "tag": "Politics",
+      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
       "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
       "timestamp": 1798543254,
       "archive_available": true,
@@ -616,15 +805,6 @@
     {
       "source": "WIRED",
       "tag": "Tech",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "timestamp": 1798542000,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/"
-    },
-    {
-      "source": "WIRED",
-      "tag": "Tech",
       "title": "Get Ready for AI in Your Brain",
       "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "timestamp": 1798542000,
@@ -632,13 +812,13 @@
       "archive_url": "http://web.archive.org/web/20261229142945/https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "Bengals’ fortunate road leads them to an an ‘all-time’ opportunity versus Ravens - The Athletic - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7895177/2026/12/29/bengals-ravens-playoffs-afc-north/",
-      "timestamp": 1798541740,
+      "source": "WIRED",
+      "tag": "Tech",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "timestamp": 1798542000,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7895177/2026/12/29/bengals-ravens-playoffs-afc-north/"
+      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/"
     },
     {
       "source": "Axios",
@@ -656,7 +836,7 @@
       "link": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change",
       "timestamp": 1798540207,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229104722/https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change"
+      "archive_url": "http://web.archive.org/web/20261229182438/https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change"
     },
     {
       "source": "WIRED",
@@ -695,49 +875,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/29/josh-shapiro-minimum-wage-2028-pennsylvania"
     },
     {
-      "source": "Axios",
+      "source": "NPR Politics",
       "tag": "Politics",
-      "title": "Five key questions the market faces in 2027",
-      "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
-      "timestamp": 1798539008,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
-      "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-      "timestamp": 1798539007,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229165640/https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
-    },
-    {
-      "source": "NPR",
-      "tag": "News",
-      "title": "In Memoriam 2026: The Musicians We Lost",
-      "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-      "timestamp": 1798538400,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229174229/https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost"
-    },
-    {
-      "source": "NPR",
-      "tag": "News",
       "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
       "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
       "timestamp": 1798538400,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261229112840/https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny"
-    },
-    {
-      "source": "NPR",
-      "tag": "World",
-      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-      "timestamp": 1798538400,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229104511/https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
     },
     {
       "source": "NPR Politics",
@@ -746,7 +890,7 @@
       "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
       "timestamp": 1798538400,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229114205/https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+      "archive_url": "http://web.archive.org/web/20261229205351/https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
     },
     {
       "source": "NPR Politics",
@@ -785,49 +929,22 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main"
     },
     {
-      "source": "NPR Politics",
-      "tag": "Politics",
-      "title": "4 million Americans lack a vote in Congress. Their delegates want change",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
-      "timestamp": 1798537387,
+      "source": "AP",
+      "tag": "News",
+      "title": "Personal data compromised in recent cyberattacks on Wyoming’s state servers",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXh0SUNabG5TYmw1Zzc4Y2dVd2tPRUtXc3U3bi1jcm8ybkZlaEhnTWJkVmxvZ0Jvd05Wck9NR1AyQ25seENEdVZIVHYydHMyZnBqV2FwM09xNFhCdG9jRC1reV84V2p0VEthbC1ubTE5dVIzcl96VHJYQl9nWkpBU1FGV3h2VkZZclBTZzRKVVR2VmpKTllEb1IwNV9kRVNNNjdDRlhCcw?oc=5",
+      "timestamp": 1798519198,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change"
+      "archive_url": null
     },
     {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-      "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798523329,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "World",
-      "title": "China has a trade advantage — but not because of subsidies",
-      "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
-      "timestamp": 1798520515,
+      "source": "AP",
+      "tag": "News",
+      "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
+      "link": "https://apnews.com/article/us-cuba-attack-strikes-miami-diaspora-little-havana-3c12258aa118aafb155ba8547fcbe972",
+      "timestamp": 1798516260,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229082105/https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Everyone wants airport lounge access. That’s a big problem",
-      "link": "https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc?syn-25a6b1a6=1",
-      "timestamp": 1798520455,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229155139/https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Drugmakers snap up Chinese medicines in record licensing spree",
-      "link": "https://www.ft.com/content/88bc6cf3-e06d-4402-a435-66ddeba6f7dd?syn-25a6b1a6=1",
-      "timestamp": 1798520403,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/88bc6cf3-e06d-4402-a435-66ddeba6f7dd?syn-25a6b1a6=1"
+      "archive_url": "http://web.archive.org/web/20261228141119/https://apnews.com/article/us-cuba-attack-strikes-miami-diaspora-little-havana-3c12258aa118aafb155ba8547fcbe972"
     },
     {
       "source": "AP",
@@ -839,15 +956,6 @@
       "archive_url": "http://web.archive.org/web/20261229121146/https://apnews.com/article/oregon-police-shooting-katie-timmerman-fed6ce5a54d7d314e89e9e736e9ad8d1"
     },
     {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
-      "timestamp": 1798513262,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229063542/https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html"
-    },
-    {
       "source": "WSJ",
       "tag": "Finance",
       "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
@@ -855,33 +963,6 @@
       "timestamp": 1798513200,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-      "timestamp": 1798512149,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229093358/https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "The six leaders running Cuba",
-      "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
-      "timestamp": 1798511033,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1"
-    },
-    {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba",
-      "link": "https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews",
-      "timestamp": 1798510740,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews"
     },
     {
       "source": "AP",
@@ -902,24 +983,6 @@
       "archive_url": "http://web.archive.org/web/20261228144638/https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
     },
     {
-      "source": "The Athletic",
-      "tag": "Sports",
-      "title": "NBA Power Rankings - The New York Times - The New York Times",
-      "link": "https://www.nytimes.com/athletic/7894390/2026/12/28/nba-power-rankings-sixers-heat-celtics-warriors/?unlocked_article_code=1.bVE.BJfJ.Hzbn03F_L_gZ&source=emp_shared_article&smid=url-share-ta",
-      "timestamp": 1798503510,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7894390/2026/12/28/nba-power-rankings-sixers-heat-celtics-warriors/?unlocked_article_code=1.bVE.BJfJ.Hzbn03F_L_gZ&source=emp_shared_article&smid=url-share-ta"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
-      "timestamp": 1798503351,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229043114/https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html"
-    },
-    {
       "source": "AP",
       "tag": "News",
       "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
@@ -927,33 +990,6 @@
       "timestamp": 1798502820,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261228213726/https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
-      "timestamp": 1798502754,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229001128/https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "timestamp": 1798497028,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229070049/https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "timestamp": 1798493220,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229150304/https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/?"
     },
     {
       "source": "Ars Technica",
@@ -974,15 +1010,6 @@
       "archive_url": "http://web.archive.org/web/20261229042001/https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
     },
     {
-      "source": "AP",
-      "tag": "News",
-      "title": "The US strike on Cuba was almost certainly a violation of international law, experts say",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakxmbjlXYi1sU1c3OE1FM1Q5V1NHa0cxeGxSZ0FLR3FFRWdaV0Jpd0tfQWY4eEtwMWh4VGdKWDJMOGhQaWUwel9ES09OZGwtdWxDdThHYU9JY2R5RTNLX0ltVm5kTTNYN2lFZTFxb0UwU20zY1RfTXNUQWo4NGIzVHdkclBuQnZ5czNmR1EtaVBPTWM3X1hwUVJXdnJxS3NVRnBWNjZOVnM?oc=5",
-      "timestamp": 1798483980,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
       "source": "WSJ",
       "tag": "Finance",
       "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
@@ -990,15 +1017,6 @@
       "timestamp": 1798482660,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261228233637/https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main"
-    },
-    {
-      "source": "AP",
-      "tag": "World",
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
-      "link": "https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01",
-      "timestamp": 1798482480,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261228104103/https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01"
     },
     {
       "source": "WSJ",
@@ -1019,31 +1037,13 @@
       "archive_url": "http://web.archive.org/web/20261229080200/https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
     },
     {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "timestamp": 1798470785,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261229052712/https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
-    },
-    {
-      "source": "Ars Technica",
-      "tag": "Tech",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "timestamp": 1798466434,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261228153048/https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
-    },
-    {
       "source": "MIT Tech Review",
       "tag": "Tech",
       "title": "This invisible light could make indoor air safer",
       "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "timestamp": 1798452000,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261228121532/https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
     },
     {
       "source": "MIT Tech Review",
