@@ -1,131 +1,482 @@
 {
-  "updated_at": "2027-01-02T14:45:11.108832+00:00",
+  "updated_at": "2027-01-02T19:51:32.447805+00:00",
   "articles": [
     {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Israeli officials believe Iran's supreme leader killed in strike",
-      "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-      "timestamp": 1798900040,
+      "source": "BBC",
+      "tag": "World",
+      "title": "Middle East conflict likely to renew pressure on energy prices",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798919366,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102060235/https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+      "archive_url": "http://web.archive.org/web/20270102140118/https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "ESPN",
+      "tag": "Sports",
+      "title": "Sources: WR pledge Jett Harrison reclassifies, will join Ohio State in 2027",
+      "link": "https://www.espn.com/college-football/story/_/id/50945641/sources-ohio-state-pledge-jett-harrison-reclassifies-2027",
+      "timestamp": 1798919123,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.espn.com/college-football/story/_/id/50945641/sources-ohio-state-pledge-jett-harrison-reclassifies-2027"
+    },
+    {
+      "source": "ESPN",
+      "tag": "Sports",
+      "title": "Sources: LSU's Leavitt expected to skip Liberty Bowl, transfer to Tennessee",
+      "link": "https://www.espn.com/college-football/story/_/id/50946666/sources-lsu-leavitt-expected-skip-bowl-transfer-tennessee",
+      "timestamp": 1798919110,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.espn.com/college-football/story/_/id/50946666/sources-lsu-leavitt-expected-skip-bowl-transfer-tennessee"
+    },
+    {
+      "source": "ESPN",
+      "tag": "Sports",
+      "title": "Chiefs to release Butker, stick with Tucker, source says",
+      "link": "https://www.espn.com/nfl/story/_/id/50946603/chiefs-release-k-harrison-butker-source-says",
+      "timestamp": 1798919110,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.espn.com/nfl/story/_/id/50946603/chiefs-release-k-harrison-butker-source-says"
+    },
+    {
+      "source": "ESPN",
+      "tag": "Sports",
+      "title": "NFLPA files grievance against Steelers over unpaid Rodgers salary",
+      "link": "https://www.espn.com/nfl/story/_/id/50944960/sources-nflpa-files-grievance-unpaid-rodgers-salary",
+      "timestamp": 1798919110,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.espn.com/nfl/story/_/id/50944960/sources-nflpa-files-grievance-unpaid-rodgers-salary"
+    },
+    {
+      "source": "ESPN",
+      "tag": "Sports",
+      "title": "West Virginia duo out as NCAA holds ground pre-PCSA signing",
+      "link": "https://www.espn.com/mens-college-basketball/story/_/id/50946092/west-virginia-lorient-buchanan-stay-ineligible-vs-kansas",
+      "timestamp": 1798919110,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.espn.com/mens-college-basketball/story/_/id/50946092/west-virginia-lorient-buchanan-stay-ineligible-vs-kansas"
+    },
+    {
+      "source": "ESPN",
+      "tag": "Sports",
+      "title": "Sources: QB Mensah declaring for NFL draft after leading Hurricanes to CFP",
+      "link": "https://www.espn.com/college-football/story/_/id/50945063/sources-miami-qb-mensah-declaring-nfl-draft",
+      "timestamp": 1798919110,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.espn.com/college-football/story/_/id/50945063/sources-miami-qb-mensah-declaring-nfl-draft"
+    },
+    {
+      "source": "ESPN",
+      "tag": "Sports",
+      "title": "Lions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'",
+      "link": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
+      "timestamp": 1798919110,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health"
     },
     {
       "source": "Bloomberg",
       "tag": "World",
-      "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
-      "timestamp": 1798899002,
+      "title": "Iran Attacks Saudi’s Biggest Oil Refinery at Ras Tanura - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack",
+      "timestamp": 1798918909,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack"
     },
     {
-      "source": "The Hill",
+      "source": "NYT Politics",
       "tag": "Politics",
-      "title": "Watch Live: Trump holds press conference on Iran strikes",
-      "link": "https://thehill.com/homenews/administration/6312723-watch-live-trump-holds-press-conference-on-iran-strikes/",
-      "timestamp": 1798898734,
+      "title": "Democrats Vowed to End the War, but Congress’s Options Are Limited",
+      "link": "https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html",
+      "timestamp": 1798918321,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6312723-watch-live-trump-holds-press-conference-on-iran-strikes/"
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html"
     },
     {
       "source": "BBC",
       "tag": "World",
       "title": "What we know about US and Israel's latest strikes on Iran",
       "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798898709,
+      "timestamp": 1798917884,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "EU condemns 'escalation' after US strikes Iran: 'A threat to peace and stability'",
-      "link": "https://thehill.com/policy/defense/6312714-us-resumed-iran-strikes/",
-      "timestamp": 1798898575,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6312714-us-resumed-iran-strikes/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Reaction to renewed US and Israeli strikes on Iran",
-      "link": "https://www.reuters.com/world/middle-east/reaction-renewed-us-israeli-strikes-iran-2027-01-02/",
-      "timestamp": 1798898471,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/reaction-renewed-us-israeli-strikes-iran-2027-01-02/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Trump is undermining his own foreign policy legacy on Ukraine",
-      "link": "https://thehill.com/opinion/6292345-trump-first-administration-russia-ukraine/",
-      "timestamp": 1798898400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/6292345-trump-first-administration-russia-ukraine/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Middle East ports order vessels to leave after Iran threats",
-      "link": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
-      "timestamp": 1798897490,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102141306/https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/"
     },
     {
       "source": "BBC",
       "tag": "World",
       "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
       "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798896795,
+      "timestamp": 1798917291,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "source": "BBC",
+      "tag": "World",
+      "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+      "timestamp": 1798917120,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Trump says Iran's supreme leader was killed in new strikes that marked a return to major operations",
+      "link": "https://apnews.com/article/iran-us-israel-trump-khamenei-d9b59bdb470d0c2389b49999b4b51876",
+      "timestamp": 1798916640,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102192152/https://apnews.com/article/iran-us-israel-trump-khamenei-d9b59bdb470d0c2389b49999b4b51876"
+    },
+    {
       "source": "The Hill",
       "tag": "Politics",
-      "title": "Iran launches retaliatory attacks on US embassies in Iraq, Qatar, Saudi Arabia",
-      "link": "https://thehill.com/policy/defense/6312679-iran-attacks-us-embassies/",
-      "timestamp": 1798896043,
+      "title": "Mental wellbeing is nonpartisan. Let’s get to work.",
+      "link": "https://thehill.com/opinion/healthcare/6312081-bipartisan-mental-health-care-priorities/",
+      "timestamp": 1798916400,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6312679-iran-attacks-us-embassies/"
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/healthcare/6312081-bipartisan-mental-health-care-priorities/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Azerbaijan says drones entered its airspace from Iran, five neutralised",
+      "link": "https://www.reuters.com/world/middle-east/azerbaijan-says-drones-entered-its-airspace-iran-five-neutralised-2027-01-02/",
+      "timestamp": 1798916247,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/azerbaijan-says-drones-entered-its-airspace-iran-five-neutralised-2027-01-02/"
     },
     {
       "source": "Bloomberg",
       "tag": "World",
-      "title": "Middle East Finance Hubs Face Fresh Shock as Iran War Resumes",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes",
-      "timestamp": 1798895841,
+      "title": "Trump Lashes Out at Democrats as He Defends New Iran Strikes - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/trump-defends-fresh-iran-strikes-while-lashing-out-at-democrats",
+      "timestamp": 1798916162,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes"
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/trump-defends-fresh-iran-strikes-while-lashing-out-at-democrats"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "link": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "timestamp": 1798916005,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Iran Retaliates Across Gulf as Trump Pledges ‘Total Victory’ - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-retaliates-across-gulf-after-new-wave-of-us-israel-attacks",
+      "timestamp": 1798915817,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/iran-retaliates-across-gulf-after-new-wave-of-us-israel-attacks"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Democrats tee up policy agenda for first week",
+      "link": "https://thehill.com/the-120/6313058-democrats-policy-first-steps/",
+      "timestamp": 1798915486,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/the-120/6313058-democrats-policy-first-steps/"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Trump’s Escalation of Iran War Stokes Republican Divisions Ahead of 2028",
+      "link": "https://www.nytimes.com/2027/01/02/us/politics/trump-iran-republican-divisions-2028.html",
+      "timestamp": 1798915410,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2027/01/02/us/politics/trump-iran-republican-divisions-2028.html"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Netanyahu: Israel 'must not back down from overthrowing the Iranian regime'",
+      "link": "https://thehill.com/policy/international/6313051-netanyahu-supports-us-israel-iran-strikes/",
+      "timestamp": 1798914281,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/international/6313051-netanyahu-supports-us-israel-iran-strikes/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "World",
+      "title": "Donald Trump is doubling down on a poor Iran bet",
+      "link": "https://www.ft.com/content/434af4cf-3128-4196-84c2-052852cda372?syn-25a6b1a6=1",
+      "timestamp": 1798914129,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102190429/https://www.ft.com/content/434af4cf-3128-4196-84c2-052852cda372?syn-25a6b1a6=1"
+    },
+    {
+      "source": "TechCrunch",
+      "tag": "Tech",
+      "title": "A bad week for Anthropic and privacy",
+      "link": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "timestamp": 1798913550,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Trump Returns to a Failed Strategy in New Gamble to Defeat Iran - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/trump-returns-to-a-failed-strategy-in-new-gamble-to-defeat-iran",
+      "timestamp": 1798913068,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/trump-returns-to-a-failed-strategy-in-new-gamble-to-defeat-iran"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Israel's Eisenkot says Iran's Supreme Leader Khamenei killed in strike -PM's office",
+      "link": "https://www.reuters.com/world/middle-east/israels-eisenkot-says-irans-supreme-leader-khamenei-killed-strike-pms-office-2027-01-02/",
+      "timestamp": 1798912994,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/israels-eisenkot-says-irans-supreme-leader-khamenei-killed-strike-pms-office-2027-01-02/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Millions of Americans are lying to their partners about money",
+      "link": "https://thehill.com/opinion/finance/6311913-americans-hide-financial-secrets/",
+      "timestamp": 1798912800,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/opinion/finance/6311913-americans-hide-financial-secrets/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Four takeaways from Trump's news conference on Iran strikes",
+      "link": "https://www.reuters.com/world/us/four-takeaways-trumps-news-conference-iran-strikes-2027-01-02/",
+      "timestamp": 1798912762,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/us/four-takeaways-trumps-news-conference-iran-strikes-2027-01-02/"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "World",
+      "title": "Why Eisenkot took Israel back to war with Iran",
+      "link": "https://www.ft.com/content/058b2816-8d3f-4cca-827c-b6d3d463531b",
+      "timestamp": 1798912675,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102195053/https://www.ft.com/content/058b2816-8d3f-4cca-827c-b6d3d463531b"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Zelensky talked with Trump on 'third phase' of Ukraine, Russia ceasefire",
+      "link": "https://thehill.com/policy/international/6312974-zelensky-trump-ukraine-ceasefire/",
+      "timestamp": 1798912510,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/international/6312974-zelensky-trump-ukraine-ceasefire/"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Trump rewrites the terms of victory in Iran",
+      "link": "https://www.axios.com/2027/01/02/trump-iran-war-objectives-victory",
+      "timestamp": 1798912396,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/trump-iran-war-objectives-victory"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Israeli officials announce Iran's supreme leader killed in strike",
+      "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+      "timestamp": 1798912341,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102181153/https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Iran’s Supreme Leader Khamenei Killed in Strike, Trump Says - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-s-supreme-leader-khamenei-killed-in-strike-trump-says",
+      "timestamp": 1798912181,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/iran-s-supreme-leader-khamenei-killed-in-strike-trump-says"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Iran's supreme leader Mojtaba Khamenei is dead, Trump says",
+      "link": "https://www.axios.com/2027/01/02/iran-khamenei-dead-trump",
+      "timestamp": 1798912107,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/iran-khamenei-dead-trump"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Italy sends warship to Cyprus as US-Israeli war with Iran renews",
+      "link": "https://www.reuters.com/business/aerospace-defense/italy-sends-warship-cyprus-us-israeli-war-with-iran-renews-2027-01-02/",
+      "timestamp": 1798912063,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/aerospace-defense/italy-sends-warship-cyprus-us-israeli-war-with-iran-renews-2027-01-02/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "News",
+      "title": "Trump says Iranian Supreme Leader Khamenei is dead",
+      "link": "https://www.reuters.com/world/middle-east/trump-says-iranian-supreme-leader-khamenei-is-dead-2027-01-02/",
+      "timestamp": 1798912014,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102174631/https://www.reuters.com/world/middle-east/trump-says-iranian-supreme-leader-khamenei-is-dead-2027-01-02/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "Trump says Iran's supreme leader dead after US-Israeli strikes",
+      "link": "https://thehill.com/policy/defense/6312984-trump-says-iran-supreme-leader-dead-after-us-israeli-strikes/",
+      "timestamp": 1798911820,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6312984-trump-says-iran-supreme-leader-dead-after-us-israeli-strikes/"
+    },
+    {
+      "source": "Reuters",
+      "tag": "World",
+      "title": "Burnham says UK, France and Germany aligned on Iran de-escalation",
+      "link": "https://www.reuters.com/world/europe/burnham-says-uk-france-germany-aligned-iran-de-escalation-2027-01-02/",
+      "timestamp": 1798911810,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/europe/burnham-says-uk-france-germany-aligned-iran-de-escalation-2027-01-02/"
+    },
+    {
+      "source": "The Hill",
+      "tag": "Politics",
+      "title": "5 takeaways as Trump touts major new strikes on Iran",
+      "link": "https://thehill.com/policy/defense/6312967-trump-defends-iran-war-press-conference-takeaways/",
+      "timestamp": 1798911798,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/defense/6312967-trump-defends-iran-war-press-conference-takeaways/"
+    },
+    {
+      "source": "NPR",
+      "tag": "News",
+      "title": "'Whole Earth Catalog' co-creator and tech visionary Stewart Brand dies at 88",
+      "link": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+      "timestamp": 1798911743,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102193330/https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+      "link": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1",
+      "timestamp": 1798910404,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102174451/https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Gasoline prices likely to rise again as Middle East war reignites",
+      "link": "https://www.axios.com/2027/01/02/iran-war-strikes-gas-prices-energy-supplies",
+      "timestamp": 1798909784,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/iran-war-strikes-gas-prices-energy-supplies"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "Trump faces impeachment, government shutdown threats from Democrats over Iran",
+      "link": "https://www.axios.com/2027/01/02/trump-iran-democrats-congress-impeach-shutdown",
+      "timestamp": 1798909360,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102171710/https://www.axios.com/2027/01/02/trump-iran-democrats-congress-impeach-shutdown"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "How the U.S. unleashed its firepower on Iran",
+      "link": "https://www.axios.com/2027/01/02/iran-strikes-caine-b1-f35-air-defense",
+      "timestamp": 1798908693,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/iran-strikes-caine-b1-f35-air-defense"
+    },
+    {
+      "source": "Axios",
+      "tag": "Politics",
+      "title": "U.S. used space strikes in opening wave of Iran attacks",
+      "link": "https://www.axios.com/2027/01/02/us-space-strikes-iran-war",
+      "timestamp": 1798907739,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/us-space-strikes-iran-war"
+    },
+    {
+      "source": "Reuters",
+      "tag": "Politics",
+      "title": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates",
+      "link": "https://www.reuters.com/business/aerospace-defense/french-president-macron-orders-warship-deploy-cyprus-middle-east-war-escalates-2027-01-02/",
+      "timestamp": 1798905911,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/business/aerospace-defense/french-president-macron-orders-warship-deploy-cyprus-middle-east-war-escalates-2027-01-02/"
     },
     {
       "source": "Bloomberg",
       "tag": "Finance",
-      "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
-      "timestamp": 1798895517,
+      "title": "Tesla Breaks Its Annual Record With Strong End-of-Year Car Sales - Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/tesla-breaks-its-annual-record-with-strong-end-of-year-car-sales",
+      "timestamp": 1798904586,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat"
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/tesla-breaks-its-annual-record-with-strong-end-of-year-car-sales"
+    },
+    {
+      "source": "WSJ",
+      "tag": "World",
+      "title": "Renewed War Upends Gulf States’ Hopes for Fresh Start",
+      "link": "https://www.wsj.com/world/middle-east/renewed-war-upends-gulf-states-hopes-for-fresh-start-b99a4783?mod=rss_worldnews",
+      "timestamp": 1798903320,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/middle-east/renewed-war-upends-gulf-states-hopes-for-fresh-start-b99a4783?mod=rss_worldnews"
+    },
+    {
+      "source": "Bloomberg",
+      "tag": "World",
+      "title": "Trump Is Bombing Iran and Cuba Because He Still Can - Bloomberg.com",
+      "link": "https://www.bloomberg.com/opinion/articles/2027-01-02/trump-is-bombing-iran-and-cuba-because-he-still-can",
+      "timestamp": 1798902935,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/opinion/articles/2027-01-02/trump-is-bombing-iran-and-cuba-because-he-still-can"
     },
     {
       "source": "NPR",
       "tag": "World",
-      "title": "Trump holds news conference on renewed attacks on Iran",
+      "title": "Photos: See the aftermath of U.S.-Israel strikes",
+      "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+      "timestamp": 1798902479,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes"
+    },
+    {
+      "source": "NYT Politics",
+      "tag": "Politics",
+      "title": "Trump Declassifies Sensitive Intelligence on Iran",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+      "timestamp": 1798901745,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
+    },
+    {
+      "source": "Financial Times",
+      "tag": "Finance",
+      "title": "What is the ‘Mother of all bombs’?",
+      "link": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+      "timestamp": 1798897896,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1"
+    },
+    {
+      "source": "NPR",
+      "tag": "World",
+      "title": "Trump says attacks on Iran will continue until 'total victory'",
       "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
       "timestamp": 1798895176,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Live updates: Trump speaks on Iran strikes; Retaliatory attacks launched on US embassies in Middle East",
-      "link": "https://thehill.com/homenews/administration/6312494-live-updates-trump-iran-strikes-new-congress/",
-      "timestamp": 1798894800,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/administration/6312494-live-updates-trump-iran-strikes-new-congress/"
     },
     {
       "source": "BBC",
@@ -135,15 +486,6 @@
       "timestamp": 1798894559,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "World",
-      "title": "Iran Retaliates Across Gulf After New Wave of US-Israel Attacks",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-retaliates-across-gulf-after-new-wave-of-us-israel-attacks",
-      "timestamp": 1798893926,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/iran-retaliates-across-gulf-after-new-wave-of-us-israel-attacks"
     },
     {
       "source": "NPR Politics",
@@ -164,49 +506,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs"
     },
     {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Democrats' few Iran hawks set to gain clout after anti-war midterms",
-      "link": "https://www.axios.com/2027/01/02/democrats-fetterman-moskowitz-israel-iran-congress",
-      "timestamp": 1798893606,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/democrats-fetterman-moskowitz-israel-iran-congress"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
-      "link": "https://www.reuters.com/legal/government/trumps-new-iran-strikes-test-democrats-power-rein-his-military-ambitions-2027-01-02/",
-      "timestamp": 1798893265,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/legal/government/trumps-new-iran-strikes-test-democrats-power-rein-his-military-ambitions-2027-01-02/"
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "Airlines cancel flights after US-Israeli strikes on Iran",
-      "link": "https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/",
-      "timestamp": 1798892212,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Iran nuclear sites hit, but no radiation spikes, IAEA says",
-      "link": "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
-      "timestamp": 1798891884,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102122612/https://www.axios.com/2027/01/02/iran-nuclear-us-israel"
-    },
-    {
       "source": "AP",
-      "tag": "World",
-      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-      "link": "https://apnews.com/article/iran-us-war-trump-chemical-weapons-fentaynl-e9b6d430de47e8f375d2cce86d9e53c9",
-      "timestamp": 1798891500,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/iran-us-war-trump-chemical-weapons-fentaynl-e9b6d430de47e8f375d2cce86d9e53c9"
+      "tag": "Politics",
+      "title": "This year’s transfer of power in Congress will be peaceful. Fears for the future remain",
+      "link": "https://apnews.com/article/trump-election-fraud-congress-peaceful-transfer-power-69aa43f5fdd7604ef467306891e1f6e7",
+      "timestamp": 1798893540,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102152820/https://apnews.com/article/trump-election-fraud-congress-peaceful-transfer-power-69aa43f5fdd7604ef467306891e1f6e7"
     },
     {
       "source": "WSJ",
@@ -232,8 +538,8 @@
       "title": "Exoskeletons Are Coming for Your Knees",
       "link": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
       "timestamp": 1798889400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102120946/https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/"
     },
     {
       "source": "WIRED",
@@ -245,24 +551,6 @@
       "archive_url": "http://web.archive.org/web/20270102121108/https://www.wired.com/story/best-handheld-vacuums/"
     },
     {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
-      "timestamp": 1798889257,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "BBC",
-      "tag": "World",
-      "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
-      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798888504,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102112710/https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "WIRED",
       "tag": "Tech",
       "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
@@ -270,60 +558,6 @@
       "timestamp": 1798887780,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wired.com/gallery/the-best-juicer-2027/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Florida Democrats walk political tightrope over Trump's Cuba strikes",
-      "link": "https://thehill.com/homenews/state-watch/6310738-florida-democrats-trump-cuba-strike/",
-      "timestamp": 1798887600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/homenews/state-watch/6310738-florida-democrats-trump-cuba-strike/"
-    },
-    {
-      "source": "The Hill",
-      "tag": "Politics",
-      "title": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
-      "link": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/",
-      "timestamp": 1798887600,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/"
-    },
-    {
-      "source": "BBC",
-      "tag": "Finance",
-      "title": "Middle East conflict could tip world closer to recession, economist warns",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
-      "timestamp": 1798887116,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102140118/https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "World",
-      "title": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/us-drops-its-biggest-non-nuclear-bomb-in-escalating-iran-war",
-      "timestamp": 1798886910,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/us-drops-its-biggest-non-nuclear-bomb-in-escalating-iran-war"
-    },
-    {
-      "source": "Bloomberg",
-      "tag": "World",
-      "title": "Modi Calls for Energy Security Measures as Iran War Flares Up",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUNaU2psOEx4N0dsMmFjbVVzTkpaRkZWWjJDRDJPbEVIUmI0djAxajljVTllN21pZW1BU2pEUWpCNlFrdXVfVmpkbDl2VEJQcXc1MGRiZ0plaWoySEFPUUo3Wm1qdmpQekpYUjdyU0pyVk9rcTB5a2xORnByZ2RkVGktanE3dWxkclRRMWNkeGNkSmNHdHRhSE9nSHRqNTZPMGJyTkVZcGpKeXl5V1pISUpR?oc=5",
-      "timestamp": 1798886115,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "tag": "World",
-      "title": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy",
-      "link": "https://www.reuters.com/world/middle-east/eu-says-escalation-middle-east-threatens-global-peace-urges-return-diplomacy-2027-01-02/",
-      "timestamp": 1798885853,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/eu-says-escalation-middle-east-threatens-global-peace-urges-return-diplomacy-2027-01-02/"
     },
     {
       "source": "WIRED",
@@ -368,25 +602,16 @@
       "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
       "timestamp": 1798884000,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102111857/https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
+      "archive_url": "http://web.archive.org/web/20270102144914/https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
     },
     {
       "source": "NPR",
       "tag": "News",
-      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "title": "Estrogen patches are having a moment — and they can be difficult to get",
       "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
       "timestamp": 1798884000,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102130430/https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
-      "link": "https://apnews.com/article/venezuela-us-attack-one-year-later-maduro-trump-1869a5e35b145a72b416499a35e44225",
-      "timestamp": 1798884000,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/venezuela-us-attack-one-year-later-maduro-trump-1869a5e35b145a72b416499a35e44225"
+      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage"
     },
     {
       "source": "WIRED",
@@ -398,49 +623,13 @@
       "archive_url": "https://web.archive.org/web/*/https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/"
     },
     {
-      "source": "Bloomberg",
-      "tag": "Finance",
-      "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
-      "timestamp": 1798882091,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes"
-    },
-    {
-      "source": "Reuters",
-      "tag": "News",
-      "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
-      "link": "https://www.reuters.com/world/middle-east/us-embassy-riyadh-is-hit-no-casualties-wsj-reports-2027-01-02/",
-      "timestamp": 1798881127,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.reuters.com/world/middle-east/us-embassy-riyadh-is-hit-no-casualties-wsj-reports-2027-01-02/"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "The road back to war: Inside Trump's decision to strike Iran again",
-      "link": "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war",
-      "timestamp": 1798872276,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "U.S. and Israel launch major strikes against Iran",
-      "link": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-      "timestamp": 1798871271,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102112350/https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
-    },
-    {
       "source": "Financial Times",
       "tag": "World",
       "title": "Donald Trump gambles with new offensive against a hardened Iran",
       "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
-      "timestamp": 1798870841,
+      "timestamp": 1798870811,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102130556/https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
+      "archive_url": "http://web.archive.org/web/20270102194534/https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
     },
     {
       "source": "BBC",
@@ -472,47 +661,20 @@
     {
       "source": "Financial Times",
       "tag": "Finance",
-      "title": "The FT Weekend 2027 cultural calendar",
-      "link": "https://www.ft.com/content/ff0aa4cc-5a2b-400c-8b85-0ce3199a3573",
-      "timestamp": 1798866153,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/ff0aa4cc-5a2b-400c-8b85-0ce3199a3573"
+      "title": "I’m accidentally sober — it’s worse/better than you think",
+      "link": "https://www.ft.com/content/d523a6ab-277e-4d89-83d0-24eccd86b96c?syn-25a6b1a6=1",
+      "timestamp": 1798866173,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102174653/https://www.ft.com/content/d523a6ab-277e-4d89-83d0-24eccd86b96c?syn-25a6b1a6=1"
     },
     {
       "source": "Financial Times",
       "tag": "Finance",
       "title": "What happened to our memory?",
       "link": "https://www.ft.com/content/1a173842-e38a-42ac-8dc4-76f4a97f2420",
-      "timestamp": 1798866039,
+      "timestamp": 1798866173,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/1a173842-e38a-42ac-8dc4-76f4a97f2420"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "I’m accidentally sober — it’s worse/better than you think",
-      "link": "https://www.ft.com/content/d523a6ab-277e-4d89-83d0-24eccd86b96c?syn-25a6b1a6=1",
-      "timestamp": 1798866030,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102131953/https://www.ft.com/content/d523a6ab-277e-4d89-83d0-24eccd86b96c?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Gen Z at 30: the new economics of growing up",
-      "link": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1",
-      "timestamp": 1798866021,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "tag": "Finance",
-      "title": "Swiss boarding schools court the global elite",
-      "link": "https://www.ft.com/content/f32e97cf-4d87-44c7-b3c7-c7243e0d92ef?syn-25a6b1a6=1",
-      "timestamp": 1798866011,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.ft.com/content/f32e97cf-4d87-44c7-b3c7-c7243e0d92ef?syn-25a6b1a6=1"
     },
     {
       "source": "AP",
@@ -524,31 +686,13 @@
       "archive_url": "http://web.archive.org/web/20270101232123/https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
     },
     {
-      "source": "Financial Times",
-      "tag": "Politics",
-      "title": "Donald Trump reignites the war that cost him Congress",
-      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
-      "timestamp": 1798862972,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102093111/https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
-      "link": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
-      "timestamp": 1798861717,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda"
-    },
-    {
       "source": "NPR",
       "tag": "News",
       "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
       "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
       "timestamp": 1798861104,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102084957/https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
     },
     {
       "source": "WSJ",
@@ -569,24 +713,6 @@
       "archive_url": "http://web.archive.org/web/20270102135957/https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews"
     },
     {
-      "source": "Axios",
-      "tag": "Politics",
-      "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
-      "link": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
-      "timestamp": 1798857871,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102071739/https://www.axios.com/2027/01/02/us-iran-island-moab-c130"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Trump Declassifies Sensitive Intelligence on Iran",
-      "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
-      "timestamp": 1798857840,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
-    },
-    {
       "source": "NYT Politics",
       "tag": "Politics",
       "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
@@ -594,6 +720,15 @@
       "timestamp": 1798857550,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20270102093047/https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html"
+    },
+    {
+      "source": "AP",
+      "tag": "World",
+      "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+      "link": "https://apnews.com/article/democrats-congress-trump-iran-strikes-ee915efaebf05114470a206e7ac2956d",
+      "timestamp": 1798856820,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102093050/https://apnews.com/article/democrats-congress-trump-iran-strikes-ee915efaebf05114470a206e7ac2956d"
     },
     {
       "source": "WSJ",
@@ -632,6 +767,24 @@
       "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
     },
     {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "World Juniors 2027 standouts - The New York Times - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7901043/2027/01/01/world-juniors-group-play-standouts-2027/?unlocked_article_code=1.cVE.V6Wy.ttFQg3TdxdQh&source=emp_shared_article&smid=ta-ios-share",
+      "timestamp": 1798850981,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7901043/2027/01/01/world-juniors-group-play-standouts-2027/?unlocked_article_code=1.cVE.V6Wy.ttFQg3TdxdQh&source=emp_shared_article&smid=ta-ios-share"
+    },
+    {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "CFP semifinals first look: Notre Dame-Utah in Sugar Bowl as Georgia awaits Orange opponent - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7902586/2027/01/01/cfp-bracket-semifinals-schedule-bowls/",
+      "timestamp": 1798849440,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7902586/2027/01/01/cfp-bracket-semifinals-schedule-bowls/"
+    },
+    {
       "source": "AP",
       "tag": "News",
       "title": "New Year’s gunfire leads to deaths and injuries across the US",
@@ -641,13 +794,13 @@
       "archive_url": "https://web.archive.org/web/*/https://apnews.com/article/new-years-eve-shootings-50b8d97d34b565eaabcc991d831f2876"
     },
     {
-      "source": "NPR",
-      "tag": "World",
-      "title": "The U.S. and Israel have launched new strikes against Iran",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-      "timestamp": 1798847326,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102114908/https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "Nobody inside Notre Dame doubted Adon Shuler. His Cotton Bowl reminded everyone else why - The Athletic - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7902833/2027/01/01/adon-shuler-notre-dame-cotton-bowl/",
+      "timestamp": 1798846740,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7902833/2027/01/01/adon-shuler-notre-dame-cotton-bowl/"
     },
     {
       "source": "WSJ",
@@ -657,24 +810,6 @@
       "timestamp": 1798845420,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20270102010003/https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews"
-    },
-    {
-      "source": "AP",
-      "tag": "News",
-      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "link": "https://apnews.com/article/cuba-us-strikes-shipyard-c92542bfcca78420620fc92a6e3bb33a",
-      "timestamp": 1798844760,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102102839/https://apnews.com/article/cuba-us-strikes-shipyard-c92542bfcca78420620fc92a6e3bb33a"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind",
-      "link": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
-      "timestamp": 1798844695,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102114616/https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html"
     },
     {
       "source": "NPR Politics",
@@ -695,6 +830,15 @@
       "archive_url": "http://web.archive.org/web/20270101113519/https://apnews.com/article/israel-palestinians-gaza-hamas-strikes-3146a7e926615db6aff7d5af380fd843"
     },
     {
+      "source": "The Athletic",
+      "tag": "Sports",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://www.nytimes.com/athletic/7899246/2027/01/01/usmnt-transfer-window-january-martinez-balogun-pepi-americans-abroad/?unlocked_article_code=1.cVE.C4nr.umSudcyR4ZBm&source=emp_shared_article&smid=url-share-ta",
+      "timestamp": 1798840721,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.nytimes.com/athletic/7899246/2027/01/01/usmnt-transfer-window-january-martinez-balogun-pepi-americans-abroad/?unlocked_article_code=1.cVE.C4nr.umSudcyR4ZBm&source=emp_shared_article&smid=url-share-ta"
+    },
+    {
       "source": "NPR Politics",
       "tag": "Politics",
       "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
@@ -710,16 +854,7 @@
       "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "timestamp": 1798837711,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102121529/https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
-    },
-    {
-      "source": "NYT Politics",
-      "tag": "Politics",
-      "title": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
-      "link": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html",
-      "timestamp": 1798833412,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102015544/https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html"
+      "archive_url": "http://web.archive.org/web/20270102173439/https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     },
     {
       "source": "Ars Technica",
@@ -737,7 +872,7 @@
       "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
       "timestamp": 1798826612,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102122557/https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+      "archive_url": "http://web.archive.org/web/20270102180121/https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
     },
     {
       "source": "TechCrunch",
@@ -749,22 +884,13 @@
       "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
     },
     {
-      "source": "NPR",
-      "tag": "News",
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-      "timestamp": 1798824252,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
-    },
-    {
       "source": "Ars Technica",
       "tag": "Tech",
       "title": "Bacterial debris can reset cells' internal clocks",
       "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
       "timestamp": 1798822862,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102100812/https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+      "archive_url": "http://web.archive.org/web/20270102181323/https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
     },
     {
       "source": "TechCrunch",
@@ -773,7 +899,7 @@
       "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
       "timestamp": 1798822800,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102090856/https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+      "archive_url": "http://web.archive.org/web/20270102181218/https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
     },
     {
       "source": "The Verge",
@@ -800,7 +926,7 @@
       "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
       "timestamp": 1798812667,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270101184411/https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+      "archive_url": "http://web.archive.org/web/20270102183213/https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
     },
     {
       "source": "The Verge",
@@ -818,7 +944,7 @@
       "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
       "timestamp": 1798808400,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102111028/https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
+      "archive_url": "http://web.archive.org/web/20270102185017/https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
     },
     {
       "source": "The Verge",
@@ -836,7 +962,7 @@
       "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
       "timestamp": 1798808400,
       "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102072740/https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+      "archive_url": "http://web.archive.org/web/20270102184534/https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
     },
     {
       "source": "Ars Technica",
@@ -853,8 +979,8 @@
       "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
       "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
       "timestamp": 1798799400,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270101112916/https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main"
     },
     {
       "source": "MIT Tech Review",
@@ -862,8 +988,8 @@
       "title": "Until breathing feels good",
       "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
       "timestamp": 1798797600,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270102001536/https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
     },
     {
       "source": "NPR Politics",
@@ -880,8 +1006,8 @@
       "title": "California high court rejects governor's request to commute hundreds of death row sentences",
       "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
       "timestamp": 1798780930,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270101054230/https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
     },
     {
       "source": "TechCrunch",
@@ -889,8 +1015,8 @@
       "title": "The government squeezes in one more startup stake before 2027",
       "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "timestamp": 1798763233,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20270102155323/https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/?"
     },
     {
       "source": "WSJ",
@@ -920,15 +1046,6 @@
       "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
-      "source": "WSJ",
-      "tag": "World",
-      "title": "Afghanistan’s Opium Business Is Back and Spreading Beyond Its Borders",
-      "link": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews",
-      "timestamp": 1798745100,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270101010112/https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews"
-    },
-    {
       "source": "The Verge",
       "tag": "Tech",
       "title": "What made California storms bad enough to postpone the Rose Parade",
@@ -945,24 +1062,6 @@
       "timestamp": 1798741800,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "timestamp": 1798740803,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
-    },
-    {
-      "source": "TechCrunch",
-      "tag": "Tech",
-      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "timestamp": 1798733400,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20270101064114/https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/?"
     },
     {
       "source": "Ars Technica",
